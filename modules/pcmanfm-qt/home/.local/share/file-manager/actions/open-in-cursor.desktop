@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Profiles=profile_id
+Name=Open in Cursor
+Icon=cursor
+
+[X-Action-Profile profile_id]
+MimeTypes=all/all;
+Exec=/home/il1v3y/.local/share/file-manager/actions/open-in-cursor.sh %F
+SelectionCount=>0

@@ -1,0 +1,5 @@
+#!/bin/bash
+# Luciole wrapper for open-in-cursor.sh (all selected paths; folder background -> $PWD)
+set -euo pipefail
+[ $# -eq 0 ] && set -- "$PWD"
+exec "$HOME/.local/share/file-manager/actions/open-in-cursor.sh" "$@"
