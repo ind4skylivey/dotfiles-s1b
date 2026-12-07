@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Profiles=profile_id
+Name=Copy git relative path
+Icon=edit-copy
+
+[X-Action-Profile profile_id]
+MimeTypes=all/all;
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/copy-git-relative-path.sh" "$1"' _ %f
+SelectionCount=1

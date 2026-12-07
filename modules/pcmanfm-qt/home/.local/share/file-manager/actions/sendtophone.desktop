@@ -6,5 +6,5 @@ Icon=kdeconnect
 
 [X-Action-Profile profile_id]
 MimeTypes=all/all;
-Exec=/home/il1v3y/.local/share/file-manager/actions/sendtophone.sh %F
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/sendtophone.sh" "$@"' _ %F
 SelectionCount=>0

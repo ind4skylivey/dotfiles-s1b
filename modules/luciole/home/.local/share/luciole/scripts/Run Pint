@@ -1,0 +1,13 @@
+#!/bin/bash
+# Luciole wrapper for run-pint.sh (folders and .php files; background -> $PWD)
+set -euo pipefail
+[ $# -eq 0 ] && set -- "$PWD"
+ok=false
+for p in "$@"; do
+  if [ -d "$p" ] || [[ "$p" == *.php ]]; then ok=true; break; fi
+done
+if ! $ok; then
+  notify-send 'Run Pint: no PHP files selected'
+  exit 0
+fi
+exec "$HOME/.local/share/file-manager/actions/run-pint.sh" "$@"

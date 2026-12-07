@@ -1,0 +1,8 @@
+#!/bin/bash
+# Luciole wrapper for sendtophone.sh (files only; needs a selection)
+set -euo pipefail
+if [ $# -eq 0 ]; then
+  notify-send 'Send to Phone: no files selected'
+  exit 0
+fi
+exec "$HOME/.local/share/file-manager/actions/sendtophone.sh" "$@"

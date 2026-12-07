@@ -70,3 +70,6 @@ docker-compose.override.yml
 # Zen: never track live prefs dumps (PII / machine paths)
 .zen-browser-config/prefs.js
 **/.zen-browser-config/prefs.js
+
+# pcmanfm-qt: recent files list is per-machine history
+**/pcmanfm-qt/**/recent-files.conf

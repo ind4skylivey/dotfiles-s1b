@@ -1,0 +1,5 @@
+#!/bin/bash
+# Luciole wrapper for emacs-dired.sh (single path; folder background -> $PWD)
+set -euo pipefail
+[ $# -eq 0 ] && set -- "$PWD"
+exec "$HOME/.local/share/file-manager/actions/emacs-dired.sh" "$1"

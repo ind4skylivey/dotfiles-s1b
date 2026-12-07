@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Profiles=profile_id
+Name=Open Kitty here
+Icon=kitty
+
+[X-Action-Profile profile_id]
+MimeTypes=all/all;
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/open-kitty-here.sh" "$1"' _ %f
+SelectionCount=1

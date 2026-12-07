@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Profiles=profile_id
+Name=Open lazygit
+Icon=git
+
+[X-Action-Profile profile_id]
+MimeTypes=all/all;
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/open-lazygit.sh" "$1"' _ %f
+SelectionCount=1

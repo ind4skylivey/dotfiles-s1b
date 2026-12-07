@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Action
+Profiles=profile_id
+Name=Run Pint
+Icon=application-x-php
+
+[X-Action-Profile profile_id]
+MimeTypes=inode/directory;text/x-php;application/x-php;
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/run-pint.sh" "$@"' _ %F
+SelectionCount=>0
