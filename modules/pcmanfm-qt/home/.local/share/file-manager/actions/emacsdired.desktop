@@ -7,5 +7,5 @@ Icon=emacs
  
 [X-Action-Profile profile_id]
 MimeTypes=inode/directory
-Exec=/home/il1v3y/.local/share/file-manager/actions/emacs-dired.sh %f
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/emacs-dired.sh" "$1"' _ %f
 # Example: Exec=gedit %f

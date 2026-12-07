@@ -6,5 +6,5 @@ Icon=application-x-php
 
 [X-Action-Profile profile_id]
 MimeTypes=inode/directory;text/x-php;application/x-php;
-Exec=/home/il1v3y/.local/share/file-manager/actions/run-pint.sh %F
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/run-pint.sh" "$@"' _ %F
 SelectionCount=>0

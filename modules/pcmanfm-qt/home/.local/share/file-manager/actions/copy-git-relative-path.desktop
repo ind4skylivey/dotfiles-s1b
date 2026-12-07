@@ -6,5 +6,5 @@ Icon=edit-copy
 
 [X-Action-Profile profile_id]
 MimeTypes=all/all;
-Exec=/home/il1v3y/.local/share/file-manager/actions/copy-git-relative-path.sh %f
+Exec=sh -c 'exec "$HOME/.local/share/file-manager/actions/copy-git-relative-path.sh" "$1"' _ %f
 SelectionCount=1

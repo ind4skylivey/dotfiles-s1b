@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+NL=$'\n'
+
 notify() {
   if command -v notify-send >/dev/null 2>&1; then
     notify-send "$1" "$2"
@@ -26,10 +28,14 @@ if [ "$#" -eq 0 ]; then
   error "No files selected."
 fi
 
-mapfile -t device_lines < <(kdeconnect-cli -a 2>&1 | grep -E '^- ' || true)
+if ! devices_out="$(kdeconnect-cli -a 2>/dev/null)"; then
+  error "kdeconnect-cli failed. Is the KDE Connect daemon running?"
+fi
+
+mapfile -t device_lines < <(grep -E '^- ' <<<"$devices_out" || true)
 
 if [ "${#device_lines[@]}" -eq 0 ]; then
-  error "No connected devices found.\nPair your phone in KDE Connect and ensure it is reachable on the LAN."
+  error "No connected devices found.${NL}Pair your phone in KDE Connect and ensure it is reachable on the LAN."
 fi
 
 declare -a device_ids=()
@@ -59,7 +65,7 @@ else
       --text="Select device:" \
       --column="Device" \
       --column="ID" \
-      --hide-column=2 \
+      --hide-column=2 --print-column=2 \
       "${zenity_rows[@]}" 2>/dev/null || true
   )
 fi

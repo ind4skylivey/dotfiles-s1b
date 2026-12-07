@@ -5,14 +5,24 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck source=_lib.sh
 source "$SCRIPT_DIR/_lib.sh"
 
-LERD_PHP="${LERD_PHP:-/home/il1v3y/.local/share/lerd/bin/php}"
+LERD_PHP="${LERD_PHP:-$HOME/.local/share/lerd/bin/php}"
+if ! command -v "$LERD_PHP" >/dev/null 2>&1; then
+  command -v php >/dev/null 2>&1 || die "PHP not found at $LERD_PHP (and no php in PATH)."
+  LERD_PHP="$(command -v php)"
+fi
+
 output=""
 failed=false
 
 for target in "$@"; do
   path="$(resolve_path "$target")"
   dir="$(resolve_dir "$path")"
-  root="$(git -C "$dir" rev-parse --show-toplevel 2>/dev/null)" || die "Not a git repository:\n$dir"
+
+  if ! root="$(git -C "$dir" rev-parse --show-toplevel 2>/dev/null)"; then
+    failed=true
+    output+="$path${NL}Not a git repository.${NL}${NL}"
+    continue
+  fi
 
   pint=""
   if [ -x "$root/vendor/bin/pint" ]; then
@@ -20,21 +30,22 @@ for target in "$@"; do
   elif command -v pint >/dev/null 2>&1; then
     pint="$(command -v pint)"
   else
-    die "Laravel Pint not found in:\n$root/vendor/bin/pint"
+    failed=true
+    output+="$path${NL}Laravel Pint not found in $root/vendor/bin/pint${NL}${NL}"
+    continue
   fi
 
   rel="$(realpath --relative-to="$root" "$path")"
   if ! line="$(cd "$root" && "$LERD_PHP" "$pint" "$rel" 2>&1)"; then
     failed=true
-    output+="$rel\n$line\n\n"
+    output+="$rel${NL}$line${NL}${NL}"
   else
-    output+="$rel: OK\n"
+    output+="$rel: OK${NL}"
   fi
 done
 
 if [ "$failed" = true ]; then
-  zenity --error --no-wrap --text="$output" 2>/dev/null || die "$output"
-  exit 1
+  die "$output"
 fi
 
 notify_ok "Pint" "Formatted $# item(s)"
