@@ -1,58 +1,81 @@
-/* Zen userContent — chrome pages only (new tab, about:*, preferences).
-   Do not style ordinary websites: that paints a wash over every page. */
+/* Zen userContent — Cyberpunk HUD refinado, look Ardia (2026-12-26).
+   Scope: internal new-tab pages only. Normal websites and
+   about:preferences / about:settings (More Settings) are not styled.
+   Previous version: userContent.css.bak-pre-polish-20261226 */
 
-@-moz-document url-prefix("about:"),
-               url-prefix("chrome://") {
+@-moz-document url("about:newtab"),
+               url("about:home"),
+               url("about:blank") {
   :root {
-    --uc-bg: #f6f0ff;
-    --uc-surface: #ece4f7;
-    --uc-text: #1a0533;
-    --uc-muted: #4a4160;
-    --uc-accent: #9333ea;
+    --uc-bg: linear-gradient(160deg, #ece0ff 0%, #e1d4ff 52%, #cff2fb 100%);
+    --uc-surface: rgba(255, 255, 255, 0.42);
+    --uc-text: #18102b;
+    --uc-muted: #3b2d5c;
+    --uc-accent: #7c3aed;
+    --uc-border: rgba(255, 255, 255, 0.48);
+    --uc-border-strong: rgba(124, 58, 237, 0.36);
+    --uc-hover: rgba(255, 255, 255, 0.58);
     --uc-cyan: #0891b2;
   }
 
   @media (prefers-color-scheme: dark) {
     :root {
-      --uc-bg: #110022;
-      --uc-surface: #1a0533;
-      --uc-text: #f5eaff;
-      --uc-muted: #c9b8e8;
-      --uc-accent: #bd00ff;
-      --uc-cyan: #00ffff;
+      --uc-bg: linear-gradient(160deg, #5b2c9e 0%, #3b4ca8 55%, #19789e 100%);
+      --uc-surface: rgba(255, 255, 255, 0.14);
+      --uc-text: #f6f2ff;
+      --uc-muted: #d9cff2;
+      --uc-accent: #c06cff;
+      --uc-border: rgba(255, 255, 255, 0.16);
+      --uc-border-strong: rgba(192, 108, 255, 0.40);
+      --uc-hover: rgba(255, 255, 255, 0.22);
+      --uc-cyan: #00d4ff;
     }
   }
 
   html,
   body {
     background: var(--uc-bg) !important;
+    background-attachment: fixed !important;
     color: var(--uc-text) !important;
+  }
+
+  .top-site-outer {
+    background: var(--uc-surface) !important;
+    border: 1px solid var(--uc-border) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: background-color 140ms ease, border-color 140ms ease !important;
+  }
+
+  .top-site-outer:hover {
+    background: var(--uc-hover) !important;
+    border-color: var(--uc-border-strong) !important;
+    transform: none !important;
+  }
+
+  .top-site-inner {
+    background: transparent !important;
+    border-radius: 8px !important;
   }
 
   input,
   textarea,
-  select,
-  button {
+  select {
     color: var(--uc-text) !important;
   }
 
   scrollbar {
-    width: 10px !important;
+    width: 8px !important;
+    background: transparent !important;
   }
 
   scrollbar thumb {
-    background: var(--uc-accent) !important;
-    border-radius: 6px !important;
+    background: var(--uc-border-strong) !important;
+    border-radius: 4px !important;
   }
 
   scrollbar thumb:hover {
-    background: var(--uc-cyan) !important;
-  }
-}
-
-@-moz-document url("about:newtab"),
-               url("about:home") {
-  body {
-    background: var(--uc-bg) !important;
+    background: var(--uc-accent) !important;
   }
 }

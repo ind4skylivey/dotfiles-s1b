@@ -1,237 +1,352 @@
 /* ===================================================================
-   Cyberpunk HUD Theme - AUTO SWITCH Light/Dark
-   Automatically detects the system color scheme
+   S1B Zen — Cyberpunk HUD refinado, look Ardia (2026-12-26)
+   One continuous gradient shell behind the top bar and the right sidebar.
+   Automatic Light + Dark via prefers-color-scheme. Vertical tabs.
+   Previous versions: userChrome.css.bak-pre-polish-20261226
    =================================================================== */
 
-/* ===== LIGHT MODE VARIABLES (CYBERPUNK GLASS) ===== */
+/* ===== LIGHT PALETTE (default + explicit light): luminous pastel HUD ===== */
 :root {
-    /* Glass backgrounds */
-  --bg: rgba(248, 243, 255, 0.97);
-  --bg-dark: rgba(243, 237, 252, 0.96);
-  --bg-darker: rgba(238, 231, 250, 0.95);
-  
-  /* CYBERPUNK + GLASS colors */
-  --purple: #9333ea;        /* Electric purple */
-  --purple-dim: #d8b4fe;    /* Vibrant light purple */
-  --purple-light: rgba(224, 231, 255, 0.80);  /* Very light purple + transparency */
-  
-  --cyan: #00d4d4;         /* Neon cyan */
-  --cyan-dim: rgba(167, 243, 208, 0.80);      /* Dimmed cyan + transparency */
-  
-  --text: #0f0a1e;
-  --text-secondary: #3f3352;
-  --text-light: #94a3b8;
-  
-  /* Stronger glow effects */
-  --glow-purple: rgba(147, 51, 234, 0.40);
-  --glow-cyan: rgba(0, 212, 212, 0.40);
-  
-  /* Neon-effect borders */
-  --border-color: rgba(203, 213, 225, 0.60);
-  --border-color-dark: rgba(148, 163, 184, 0.60);
-  
-  /* Glass effect */
-  --glass-blur: blur(12px);
-  --glass-bg: rgba(246, 240, 255, 0.94);
+  color-scheme: light dark;
+
+  --hud-shell: linear-gradient(180deg, #c4a0ff 0%, #b993ff 26%, #9eb8ff 62%, #8ee0f7 100%);
+  --hud-sidebar: linear-gradient(180deg, #c8a6ff 0%, #b993ff 30%, #9eb8ff 64%, #8ee0f7 100%);
+  --hud-topbar: linear-gradient(90deg, #c4a0ff 0%, #cdb2f8 55%, #e0b8e6 100%);
+
+  --bg: #e6dcff;
+  --bg-elevated: #f3ecff;
+  --bg-subtle: #e9dfff;
+  --glass-bg: rgba(255, 255, 255, 0.48);
+  --glass-blur: blur(18px) saturate(150%);
+
+  --border: rgba(124, 58, 237, 0.28);
+  --border-strong: rgba(124, 58, 237, 0.36);
+  --accent: #7c3aed;
+  --accent-soft: rgba(124, 58, 237, 0.14);
+  --accent-hover: rgba(124, 58, 237, 0.22);
+  --cyan: #0891b2;
+
+  --text: #18102b;
+  --text-muted: #3b2d5c;
+  --text-disabled: #7a6a99;
+  --text-on-accent: #ffffff;
+
+  --pill-bg: rgba(255, 255, 255, 0.36);
+  --pill-border: rgba(255, 255, 255, 0.48);
+  --pill-hover-bg: rgba(255, 255, 255, 0.56);
+  --pill-hover-shadow: 0 0 10px rgba(124, 58, 237, 0.18), 0 0 6px rgba(14, 165, 233, 0.14);
+  --pill-selected-bg: linear-gradient(135deg, rgba(124, 58, 237, 0.90) 0%, rgba(124, 58, 237, 0.88) 55%, rgba(14, 165, 233, 0.84) 100%);
+  --pill-selected-border: rgba(255, 255, 255, 0.55);
+  --pill-selected-shadow: 0 3px 12px rgba(124, 58, 237, 0.34), 0 0 8px rgba(8, 145, 178, 0.20);
+
+  --urlbar-glass: rgba(255, 255, 255, 0.48);
+  --urlbar-border: rgba(255, 255, 255, 0.60);
+  --menu-bg: #f3ecff;
+  --menu-hover: linear-gradient(135deg, rgba(139, 92, 246, 0.22), rgba(6, 182, 212, 0.18));
+
+  --shadow-elevated: 0 10px 28px rgba(76, 29, 149, 0.20), 0 0 14px rgba(124, 58, 237, 0.14);
+  --focus-ring: 0 0 0 1px rgba(124, 58, 237, 0.45), 0 0 12px rgba(124, 58, 237, 0.28), 0 0 10px rgba(8, 145, 178, 0.22);
+
+  /* Legacy aliases kept so the Compact Mode Pack keeps resolving */
+  --purple: var(--accent);
+  --purple-dim: var(--border-strong);
+  --bg-dark: var(--bg-subtle);
+  --bg-darker: var(--bg-subtle);
 }
 
-/* ===== DARK MODE VARIABLES (original cyberpunk HUD) ===== */
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root {
-    --bg: #110022;
-    --bg-dark: #0d001a;
-    
-    --purple: #bd00ff;
-    --purple-dim: #5c0099;
-    
-    --cyan: #00ffff;
-    
-    --text: #f5eaff;
-    
-    --glow-purple: rgba(189, 0, 255, 0.4);
-    --glow-cyan: rgba(0, 255, 255, 0.3);
-    
-    --border-color: var(--purple-dim);
-    --border-color-dark: var(--purple-dim);
-    
-    --glass-bg: rgba(17, 0, 34, 0.70);
+    --hud-shell: linear-gradient(180deg, #c4a0ff 0%, #b993ff 26%, #9eb8ff 62%, #8ee0f7 100%);
+    --bg: #e6dcff;
+    --bg-elevated: #f3ecff;
+    --bg-subtle: #e9dfff;
+    --glass-bg: rgba(255, 255, 255, 0.48);
+    --text: #18102b;
+    --text-muted: #3b2d5c;
   }
 }
 
-/* ===================================================================
-   COMMON STYLES (work for both modes)
-   =================================================================== */
+/* ===== DARK PALETTE: Ardia royal violet -> indigo -> cyan HUD ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hud-shell: linear-gradient(180deg, #5b2c9e 0%, #4a2a8f 24%, #3b4ca8 60%, #19789e 100%);
+    --hud-sidebar: linear-gradient(180deg, #5b2c9e 0%, #3b4ca8 55%, #19789e 100%);
+    --hud-topbar: linear-gradient(90deg, #5b2c9e 0%, #4a2575 55%, #63285c 100%);
 
+    --bg: #1a0f33;
+    --bg-elevated: #130a24;
+    --bg-subtle: #1d1136;
+    --glass-bg: rgba(255, 255, 255, 0.12);
+    --glass-blur: blur(18px) saturate(160%);
+
+    --border: rgba(255, 255, 255, 0.16);
+    --border-strong: rgba(192, 108, 255, 0.40);
+    --accent: #c06cff;
+    --accent-soft: rgba(192, 108, 255, 0.18);
+    --accent-hover: rgba(192, 108, 255, 0.26);
+    --cyan: #00d4ff;
+
+    --text: #f6f2ff;
+    --text-muted: #d9cff2;
+    --text-disabled: #9a8cbb;
+    --text-on-accent: #ffffff;
+
+    --pill-bg: rgba(255, 255, 255, 0.14);
+    --pill-border: rgba(255, 255, 255, 0.16);
+    --pill-hover-bg: rgba(255, 255, 255, 0.22);
+    --pill-hover-shadow: 0 0 10px rgba(192, 108, 255, 0.26), 0 0 6px rgba(0, 212, 255, 0.16);
+    --pill-selected-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.22) 60%, rgba(0, 212, 255, 0.18) 100%);
+    --pill-selected-border: rgba(255, 255, 255, 0.38);
+    --pill-selected-shadow: 0 2px 12px rgba(0, 0, 0, 0.22), 0 0 10px rgba(192, 108, 255, 0.32);
+
+    --urlbar-glass: rgba(255, 255, 255, 0.14);
+    --urlbar-border: rgba(255, 255, 255, 0.22);
+    --menu-bg: #130a24;
+    --menu-hover: linear-gradient(135deg, rgba(192, 108, 255, 0.26), rgba(0, 212, 255, 0.18));
+
+    --shadow-elevated: 0 10px 28px rgba(0, 0, 0, 0.48), 0 0 16px rgba(192, 108, 255, 0.20);
+    --focus-ring: 0 0 0 1px rgba(192, 108, 255, 0.55), 0 0 12px rgba(192, 108, 255, 0.32), 0 0 10px rgba(0, 212, 255, 0.24);
+  }
+}
+
+/* ===== NATIVE FIREFOX / ZEN TOKENS ===== */
+:root {
+  --lwt-text-color: var(--text) !important;
+  --toolbar-color: var(--text) !important;
+  --toolbox-textcolor: var(--text) !important;
+  --toolbarbutton-icon-fill: var(--text) !important;
+  --tab-selected-textcolor: #ffffff !important;
+  --lwt-toolbarbutton-hover-background: var(--pill-hover-bg) !important;
+  --lwt-toolbarbutton-active-background: var(--pill-selected-bg) !important;
+
+  --lwt-accent-color: transparent !important;
+  --toolbar-bgcolor: transparent !important;
+  --zen-themed-toolbar-bg: transparent !important;
+  --zen-themed-toolbar-bg-transparent: transparent !important;
+  --zen-main-browser-background: transparent !important;
+  --zen-main-browser-background-toolbar: transparent !important;
+
+  --panel-background: var(--menu-bg) !important;
+  --panel-color: var(--text) !important;
+  --panel-border-color: var(--border-strong) !important;
+  --arrowpanel-background: var(--menu-bg) !important;
+  --arrowpanel-color: var(--text) !important;
+  --arrowpanel-border-color: var(--border-strong) !important;
+
+  --zen-primary-color: var(--accent) !important;
+  --zen-secondary-color: var(--cyan) !important;
+}
+
+/* ===== ONE CONTINUOUS GRADIENT SHELL =====
+   Zen paints its workspace colour on ::before/::after of
+   #zen-toolbar-background and #zen-browser-background. Those layers are
+   cleared so the single vertical gradient on #zen-main-app-wrapper shows
+   through both the top bar and the right sidebar with no seam. */
+#zen-main-app-wrapper,
 #main-window {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-}
-
-#nav-bar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-bottom: 2px solid var(--purple) !important;
-  box-shadow: 0 2px 8px var(--glow-purple) !important;
-  border-radius: 12px 12px 0 0 !important;
-  margin: 4px 8px 0 8px !important;
-}
-
-#urlbar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border: 2px solid var(--purple-dim) !important;
-  color: var(--cyan) !important;
-  border-radius: 20px !important;
-  transition: all 0.2s ease !important;
-  box-shadow: inset 0 2px 4px rgba(0, 212, 212, 0.1) !important;
-}
-
-#urlbar:focus-within {
-  border-color: var(--purple) !important;
-  box-shadow: 0 0 16px var(--glow-cyan), 0 0 6px var(--glow-cyan) inset !important;
-  transform: scale(1.01) !important;
-}
-
-#urlbar:hover {
-  border-color: var(--purple) !important;
-  box-shadow: 0 0 8px var(--glow-purple) !important;
-}
-
-#urlbar-input {
+  background: var(--hud-shell) !important;
   color: var(--text) !important;
 }
 
-.urlbarView-row[selected] {
-  background-color: var(--purple-light, #7b00b3) !important;
-  color: var(--text) !important;
+#zen-toolbar-background::before,
+#zen-toolbar-background::after,
+#zen-browser-background::before,
+#zen-browser-background::after,
+.zen-browser-generic-background::before,
+.zen-browser-generic-background::after {
+  background: transparent !important;
+  opacity: 0 !important;
 }
 
-.tabbrowser-tab {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  color: var(--text-secondary, var(--text)) !important;
-  border: 2px solid transparent !important;
-  border-radius: 8px 8px 0 0 !important;
-  transition: all 0.2s ease !important;
-  margin: 0 2px !important;
-  box-shadow: 0 2px 4px rgba(147, 51, 234, 0.1) !important;
+#navigator-toolbox,
+#nav-bar,
+#TabsToolbar,
+#zen-appcontent-navbar-container,
+#zen-appcontent-navbar-wrapper,
+#zen-appcontent-wrapper,
+#browser,
+#tabbrowser-tabbox {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
 }
 
-.tabbrowser-tab:hover {
-  border-color: var(--purple) !important;
-  box-shadow: 0 0 12px var(--glow-purple) !important;
-  background: rgba(236, 232, 255, 0.85) !important;
-  color: var(--text) !important;
-  transform: translateY(-1px) !important;
+#navigator-toolbox {
+  border: none !important;
+  backdrop-filter: none !important;
 }
 
-.tabbrowser-tab[selected="true"] {
-  background: linear-gradient(135deg, var(--purple) 0%, #7b00b3 100%) !important;
-  color: #ffffff !important;
-  border: 2px solid var(--purple) !important;
-  box-shadow: 0 0 20px var(--glow-purple), 0 0 8px var(--glow-purple) inset !important;
-  transform: translateY(-2px) !important;
-}
-
-.tabbrowser-tab[selected="true"]:hover {
-  box-shadow: 0 0 20px var(--glow-purple), 0 0 6px var(--glow-purple) inset !important;
-}
-
-.tabs-newtab-button {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  color: var(--text-secondary, var(--text)) !important;
-  border: 2px solid var(--purple-dim) !important;
-  border-radius: 8px 8px 0 0 !important;
-  margin: 0 2px !important;
-  transition: all 0.2s ease !important;
-}
-
-.tabs-newtab-button:hover {
-  background-color: var(--bg) !important;
-  color: var(--purple) !important;
-  border-color: var(--purple-dim) !important;
-}
-
+#nav-bar,
 #TabsToolbar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-bottom: 2px solid var(--purple-dim) !important;
-  border-radius: 0 0 12px 12px !important;
-  box-shadow: 0 4px 12px var(--glow-purple) !important;
-  margin: 0 8px !important;
+  border: none !important;
+  margin: 0 !important;
 }
 
-.scrollbar-arrow {
-  background-color: var(--bg-dark) !important;
+/* ===== URL BAR: frosted capsule on the gradient ===== */
+#urlbar {
+  color: var(--text) !important;
+  transform: none !important;
+  background: transparent !important;
 }
 
-scrollbar[orient="vertical"] {
-  background-color: var(--bg-darker, var(--bg-dark)) !important;
-  border-left: 1px solid var(--border-color, var(--purple-dim)) !important;
+#urlbar-background {
+  background: var(--urlbar-glass) !important;
+  border: 1px solid var(--urlbar-border) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(14px) saturate(150%) !important;
+  transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease !important;
 }
 
-scrollbar[orient="vertical"] thumb {
-  background-color: var(--purple-dim) !important;
-  border-radius: 2px !important;
+#urlbar:hover:not([focused="true"]) > #urlbar-background {
+  border-color: var(--border-strong) !important;
 }
 
-scrollbar[orient="vertical"] thumb:hover {
-  background-color: var(--purple) !important;
-  box-shadow: 0 0 6px var(--glow-purple) !important;
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[breakout-extend="true"] > #urlbar-background {
+  background: var(--urlbar-glass) !important;
+  border-color: var(--border-strong) !important;
+  box-shadow: var(--focus-ring) !important;
 }
 
-#browser-bottombox {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-top: 2px solid var(--purple-dim) !important;
-  border-radius: 12px 12px 0 0 !important;
-  margin: 0 8px !important;
-  box-shadow: 0 -2px 8px var(--glow-purple) !important;
+#urlbar-input,
+.urlbar-input {
+  color: var(--text) !important;
 }
 
+#urlbar .urlbar-icon,
+#urlbar .toolbarbutton-icon {
+  fill: var(--text) !important;
+  color: var(--text) !important;
+}
+
+.urlbarView {
+  color: var(--text) !important;
+}
+
+.urlbarView-row {
+  border-radius: 8px !important;
+  color: var(--text) !important;
+}
+
+.urlbarView-row:hover,
+.urlbarView-row[selected] {
+  background: var(--menu-hover) !important;
+  color: var(--text) !important;
+}
+
+.urlbarView-row[selected] .urlbarView-title,
+.urlbarView-row[selected] .urlbarView-url,
+.urlbarView-row[selected] .urlbarView-action {
+  color: var(--text) !important;
+}
+
+.urlbarView-url {
+  color: var(--cyan) !important;
+}
+
+/* ===== VERTICAL TABS: frosted glass pills ===== */
+.tabbrowser-tab {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transform: none !important;
+  margin-block: 1px !important;
+  color: var(--text) !important;
+  transition: none !important;
+}
+
+.tabbrowser-tab .tab-background {
+  background: var(--pill-bg) !important;
+  border: 1px solid var(--pill-border) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  outline: none !important;
+  margin-inline: 4px !important;
+  backdrop-filter: blur(10px) saturate(140%) !important;
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease !important;
+}
+
+.tabbrowser-tab[zen-essential="true"] .tab-background {
+  border-radius: 10px !important;
+}
+
+.tabbrowser-tab:hover:not(:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"])) .tab-background {
+  background: var(--pill-hover-bg) !important;
+  border-color: rgba(255, 255, 255, 0.55) !important;
+  box-shadow: var(--pill-hover-shadow) !important;
+}
+
+.tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-background,
+.tabbrowser-tab > .tab-stack > .tab-background:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) {
+  background: var(--pill-selected-bg) !important;
+  border: 1px solid var(--pill-selected-border) !important;
+  box-shadow: var(--pill-selected-shadow) !important;
+}
+
+.tabs-newtab-button,
+#tabs-newtab-button {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 8px !important;
+  color: var(--text) !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: background-color 140ms ease !important;
+}
+
+.tabs-newtab-button:hover,
+#tabs-newtab-button:hover {
+  background: var(--pill-hover-bg) !important;
+  color: var(--text) !important;
+}
+
+/* ===== TOOLBAR BUTTONS ===== */
 #back-button,
 #forward-button,
 #home-button,
 #reload-button,
-#stop-button {
-  color: var(--text-secondary, var(--text)) !important;
+#stop-button,
+#nav-bar toolbarbutton {
+  color: var(--text) !important;
+  transform: none !important;
 }
 
 #back-button[disabled],
 #forward-button[disabled] {
-  opacity: 0.4 !important;
+  color: var(--text-disabled) !important;
+  opacity: 0.6 !important;
 }
 
-#back-button:hover:not([disabled]),
-#forward-button:hover:not([disabled]),
-#home-button:hover,
-#reload-button:hover,
-#stop-button:hover {
-  color: var(--purple) !important;
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-radius: 8px !important;
-  box-shadow: 0 0 8px var(--glow-purple) !important;
-  transform: scale(1.05) !important;
+#nav-bar .toolbarbutton-icon {
+  border-radius: 6px !important;
+  transition: background-color 140ms ease !important;
 }
 
-#status-bar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  color: var(--text-secondary, var(--text)) !important;
-  border-top: 2px solid var(--purple-dim) !important;
-  border-radius: 12px 12px 0 0 !important;
-  margin: 0 8px !important;
+#nav-bar toolbarbutton:hover:not([disabled]) > .toolbarbutton-icon {
+  background: var(--pill-hover-bg) !important;
+  box-shadow: none !important;
 }
 
-/* ===== MENUS: structure only (no colors here) =====
-   menupopup = the card. menu = a ROW (Compact mode, Live Folder).
-   Colors live in the two @media blocks below so light/dark never mix. */
+/* ===== MENUS AND PANELS ===== */
+menupopup,
+panel {
+  --panel-background: var(--menu-bg) !important;
+  --panel-color: var(--text) !important;
+  --arrowpanel-background: var(--menu-bg) !important;
+  --arrowpanel-color: var(--text) !important;
+}
+
 menupopup {
   backdrop-filter: none !important;
-  border-radius: 14px !important;
+  border-radius: 10px !important;
   padding: 6px !important;
+  background: var(--menu-bg) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: var(--shadow-elevated) !important;
 }
 
 menupopup > menu,
@@ -241,6 +356,18 @@ menupopup > menuitem {
   box-shadow: none !important;
   border-radius: 8px !important;
   min-height: 30px !important;
+  color: var(--text) !important;
+}
+
+menupopup > menuitem[disabled="true"],
+menupopup > menu[disabled="true"] {
+  color: var(--text-disabled) !important;
+}
+
+menupopup > menu:is(:hover, [_moz-menuactive="true"]):not([disabled="true"]),
+menupopup > menuitem:is(:hover, [_moz-menuactive="true"], [selected="true"]):not([disabled="true"]) {
+  background: var(--menu-hover) !important;
+  color: var(--text) !important;
 }
 
 menuseparator {
@@ -249,104 +376,97 @@ menuseparator {
   max-height: 1px !important;
   margin: 4px 8px !important;
   border: none !important;
+  background: var(--border) !important;
 }
 
-findbar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border: 2px solid var(--purple-dim) !important;
+#appMenu-popup,
+#appMenu-popup panelview,
+#appMenu-popup .panel-subview-body,
+panel panelview {
+  background: var(--menu-bg) !important;
   color: var(--text) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 4px 12px var(--glow-cyan) !important;
+}
+
+#appMenu-popup .toolbarbutton-1,
+panel .subviewbutton {
+  color: var(--text) !important;
+  border-radius: 8px !important;
+}
+
+#appMenu-popup .toolbarbutton-1:hover:not([disabled]),
+panel .subviewbutton:hover:not([disabled]) {
+  background: var(--menu-hover) !important;
+  color: var(--text) !important;
+}
+
+/* ===== FIND BAR ===== */
+findbar {
+  background: var(--menu-bg) !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--text) !important;
+  border-radius: 10px !important;
+  box-shadow: var(--shadow-elevated) !important;
 }
 
 #FindToolbar {
   background-color: transparent !important;
+  color: var(--text) !important;
 }
 
+/* ===== SIDEBAR (bookmarks / history) ===== */
+#sidebar-box,
 #sidebar {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-right: 2px solid var(--purple-dim) !important;
-  border-radius: 0 12px 12px 0 !important;
-  box-shadow: -4px 0 12px var(--glow-purple) !important;
+  background: var(--menu-bg) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
 }
 
 #sidebar-header {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-bottom: 2px solid var(--purple-dim) !important;
-  color: var(--purple) !important;
+  background: transparent !important;
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--text) !important;
   font-weight: 600 !important;
-  border-radius: 0 12px 0 0 !important;
-  padding: 8px !important;
 }
 
 .tree-row:hover {
-  background: linear-gradient(135deg, var(--purple-light), var(--cyan-dim)) !important;
+  background: var(--menu-hover) !important;
   border-radius: 6px !important;
 }
 
 .tree-row[selected="true"] {
-  background: linear-gradient(135deg, var(--purple), #7b00b3) !important;
-  color: white !important;
+  background: var(--pill-selected-bg) !important;
+  color: #ffffff !important;
   border-radius: 6px !important;
-  box-shadow: 0 2px 8px var(--glow-purple) !important;
+  box-shadow: none !important;
 }
 
-/* Page tint: dark keeps the cyberpunk glass tint over pages (scoped to
-   prefer-dark). In prefer-light it produced a white wash, so it is light-off. */
-@media (prefers-color-scheme: dark) {
-  browser[type="content"] > html {
-    background: var(--glass-bg) !important;
-  }
+/* ===== SCROLLBARS ===== */
+scrollbar {
+  background-color: transparent !important;
 }
 
-.top-site-outer {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border: 2px solid var(--purple-dim) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 4px 12px var(--glow-purple) !important;
-  transition: all 0.2s ease !important;
+scrollbar thumb {
+  background-color: var(--border-strong) !important;
+  border-radius: 4px !important;
 }
 
-.top-site-outer:hover {
-  border-color: var(--purple) !important;
-  box-shadow: 0 0 16px var(--glow-purple) !important;
-  transform: translateY(-4px) !important;
-  background: rgba(236, 232, 255, 0.60) !important;
+scrollbar thumb:hover {
+  background-color: var(--accent) !important;
 }
 
-.top-site-inner {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
+/* ===== STATUS ===== */
+#statuspanel-label {
+  background: var(--menu-bg) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
   border-radius: 8px !important;
 }
 
-#browser {
-  background: var(--glass-bg) !important;
-}
-
-#toolbox {
-  background: var(--glass-bg) !important;
-  backdrop-filter: var(--glass-blur) !important;
-  border-top: 2px solid var(--purple-dim) !important;
-  border-radius: 12px 12px 0 0 !important;
-  margin: 0 8px !important;
-  box-shadow: 0 -4px 12px var(--glow-purple) !important;
-}
-
-#toolbox-splitter {
-  border-top: 2px solid var(--purple-dim) !important;
-  height: 4px !important;
-  background: linear-gradient(90deg, transparent, var(--purple-dim), transparent) !important;
-}
-
-/* ===== ZEN THEME COMPATIBILITY ===== */
-:root {
-  --zen-primary-color: var(--purple) !important;
-  --zen-secondary-color: var(--cyan) !important;
+/* Web pages: never paint a glass curtain over content */
+browser[type="content"] > html {
+  background: transparent !important;
 }
 
 /* ===== COMPACT MODE PACK — 2026-10-26 S1B Sysadmin (v2) =====
@@ -450,9 +570,8 @@ findbar {
   border-radius: 10px !important;
 }
 
-/* ===== TEXT PRESENCE (2026-10-28) =====
-   Sidebar chrome IDs change across Zen versions; pin native color tokens
-   AND the toolbox (the real left rail) so labels/icons cannot wash out. */
+
+/* ===== TEXT PRESENCE (2026-10-28, HUD 2026-12-26) ===== */
 .tab-label,
 .tab-text {
   color: var(--text) !important;
@@ -469,7 +588,7 @@ findbar {
   --toolbarbutton-icon-fill: var(--text) !important;
 }
 
-#navigator-toolbox label,
+#navigator-toolbox label:not(.zen-tab-sublabel),
 #navigator-toolbox .toolbarbutton-text,
 #zen-workspaces-button,
 .zen-current-workspace-indicator,
@@ -488,105 +607,109 @@ findbar {
   color: var(--text) !important;
 }
 
-/* ===== LIGHT MODE FIX (2026-10-28) =====
-   Chrome prefers-color-scheme tracks gsettings color-scheme: in prefer-light
-   these rules engage and make light fully readable on its own. Dark keeps
-   the original cyberpunk glass menus above. Selectors mirror the originals
-   (menupopup > menuitem outranks bare menuitem, so match or exceed it). */
+/* Selected pill: white label, subtitle and icons in BOTH modes.
+   Zen 1.28b sets selected/visuallyselected as boolean attributes
+   (selected=""), so match presence, not only ="true".
+   Placed last and with IDs so it beats #navigator-toolbox label. */
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]),
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) label,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-label,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-text,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .zen-tab-sublabel,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-label-container,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-icon-image,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-close-button,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .toolbarbutton-icon {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .zen-tab-sublabel {
+  color: rgba(255, 255, 255, 0.86) !important;
+}
+
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-icon-image,
+#navigator-toolbox .tabbrowser-tab:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .toolbarbutton-icon {
+  fill: #ffffff !important;
+}
+
+/* Two-line tabs (title + .zen-tab-sublabel, e.g. host 127.0.0.1:7777).
+   Every Zen 1.28b tab carries <label class="zen-tab-sublabel"> defaulting to
+   "Back to pinned url", hidden via opacity: 0 unless [zen-show-sublabel] is set.
+   Keep it hidden normally, and stack cleanly with breathing room only when active. */
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab:not([zen-show-sublabel]) .zen-tab-sublabel {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]),
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) > .tab-stack,
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) .tab-content,
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) .tab-background {
+  min-height: 46px !important;
+  height: auto !important;
+}
+
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) .tab-label-container {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 2px !important;
+  padding-block: 5px !important;
+}
+
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) .tab-label-container > .tab-label {
+  transform: none !important;
+  position: static !important;
+  line-height: 1.2 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:not([zen-essential]):not([zen-essential="true"]) .tab-label-container > .zen-tab-sublabel {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  display: block !important;
+  margin: 0 !important;
+  line-height: 1.2 !important;
+  font-size: x-small !important;
+  max-width: 100% !important;
+  width: auto !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  opacity: 0.82 !important;
+}
+
+#navigator-toolbox #tabbrowser-tabs .tabbrowser-tab[zen-show-sublabel]:is([selected], [selected="true"], [visuallyselected], [visuallyselected="true"]) .tab-label-container > .zen-tab-sublabel {
+  color: rgba(255, 255, 255, 0.86) !important;
+  opacity: 1 !important;
+}
+
+/* ===== LIGHT MODE: no white glass curtain over web pages ===== */
 @media (prefers-color-scheme: light) {
-  :root {
-    --lwt-text-color: #0f0a1e !important;
-    --toolbar-color: #0f0a1e !important;
-    --toolbox-textcolor: #0f0a1e !important;
-    --toolbarbutton-icon-fill: #0f0a1e !important;
-    --tab-selected-textcolor: #0f0a1e !important;
-  }
-  menupopup {
-    color-scheme: light !important;
-    background: #f6f0ff !important;
-    color: #1a0533 !important;
-    border: 2px solid #9333ea !important;
-    box-shadow: 0 0 0 1px #e9d5ff, 0 10px 28px rgba(147, 51, 234, 0.22) !important;
-  }
-  menupopup > menu,
-  menupopup > menuitem {
-    background: transparent !important;
-    color: #1a0533 !important;
-  }
-  menupopup > menuitem[disabled="true"],
-  menupopup > menu[disabled="true"] {
-    color: #9b87b0 !important;
-  }
-  menupopup > menu:is(:hover, [_moz-menuactive="true"]):not([disabled="true"]),
-  menupopup > menuitem:is(:hover, [_moz-menuactive="true"], [selected="true"]):not([disabled="true"]) {
-    background: linear-gradient(135deg, #e9d5ff 0%, #a5f3fc 100%) !important;
-    color: #1a0533 !important;
-  }
-  menuseparator {
-    background: #d8b4fe !important;
-  }
-  #appMenu-popup,
-  #appMenu-popup panelview,
-  #appMenu-popup .panel-subview-body {
-    color-scheme: light !important;
-    --panel-background: #f6f0ff !important;
-    --panel-color: #1a0533 !important;
-    --arrowpanel-background: #f6f0ff !important;
-    --arrowpanel-color: #1a0533 !important;
-    background: #f6f0ff !important;
-    color: #1a0533 !important;
-  }
-  .tab-label,
-  .tab-text,
-  #navigator-toolbox label,
-  #navigator-toolbox .toolbarbutton-text,
-  #zen-workspaces-button,
-  .zen-current-workspace-indicator,
-  .zen-workspace-name {
-    color: #0f0a1e !important;
-    opacity: 1 !important;
-  }
-  /* No white glass curtain over web pages in light mode */
   browser[type="content"] > html {
     background: transparent !important;
   }
 }
 
-/* ===== DARK MENUS: neon violet cyberpunk ===== */
 @media (prefers-color-scheme: dark) {
-  menupopup {
-    color-scheme: dark !important;
-    background: #1a0533 !important;
-    color: #f5eaff !important;
-    border: 2px solid #bd00ff !important;
-    box-shadow: 0 0 18px rgba(189, 0, 255, 0.45), 0 0 8px rgba(0, 255, 255, 0.18) !important;
-  }
-  menupopup > menu,
-  menupopup > menuitem {
-    background: transparent !important;
-    color: #f5eaff !important;
-  }
-  menupopup > menuitem[disabled="true"],
-  menupopup > menu[disabled="true"] {
-    color: #7a6494 !important;
-  }
-  menupopup > menu:is(:hover, [_moz-menuactive="true"]):not([disabled="true"]),
-  menupopup > menuitem:is(:hover, [_moz-menuactive="true"], [selected="true"]):not([disabled="true"]) {
-    background: linear-gradient(135deg, #7b00b3 0%, #0d7377 100%) !important;
-    color: #ffffff !important;
-  }
-  menuseparator {
-    background: #5c0099 !important;
-  }
+  menupopup,
   #appMenu-popup,
   #appMenu-popup panelview,
   #appMenu-popup .panel-subview-body {
     color-scheme: dark !important;
-    --panel-background: #1a0533 !important;
-    --panel-color: #f5eaff !important;
-    --arrowpanel-background: #1a0533 !important;
-    --arrowpanel-color: #f5eaff !important;
-    background: #1a0533 !important;
-    color: #f5eaff !important;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  menupopup,
+  #appMenu-popup,
+  #appMenu-popup panelview,
+  #appMenu-popup .panel-subview-body {
+    color-scheme: light !important;
   }
 }
