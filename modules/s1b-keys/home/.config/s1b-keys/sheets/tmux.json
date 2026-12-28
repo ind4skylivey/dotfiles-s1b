@@ -1,0 +1,549 @@
+{
+  "id": "tmux",
+  "title": "TMUX",
+  "subtitle": "Prefix Ctrl+Space · ~/.config/tmux/tmux.conf · copy-mode vi",
+  "starter": {
+    "label": "Prefix:",
+    "keys": [
+      "Ctrl+Space",
+      "|",
+      "-",
+      "c",
+      "["
+    ]
+  },
+  "footer": {
+    "badge": "PREFIX Ctrl+Space",
+    "left": "RAlt tap también manda el prefix · prefix + h abre el cheatsheet",
+    "right": "v · Ctrl+V · y en copy-mode-vi"
+  },
+  "cards": [
+    {
+      "title": "01 · Prefix y panes",
+      "tag": "splits",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Prefix",
+          "keys": [
+            "Ctrl+Space"
+          ],
+          "hot": [
+            "Ctrl+Space"
+          ]
+        },
+        {
+          "desc": "Split lado a lado / arriba-abajo",
+          "keys": [
+            "prefix + |",
+            "/",
+            "prefix + -"
+          ],
+          "hot": [
+            "prefix + |"
+          ]
+        },
+        {
+          "desc": "Moverse entre panes",
+          "keys": [
+            "Ctrl+HJKL"
+          ]
+        },
+        {
+          "desc": "Redimensionar pane",
+          "keys": [
+            "Alt+Shift+HJKL"
+          ]
+        },
+        {
+          "desc": "Cerrar pane / zoom",
+          "keys": [
+            "prefix + x",
+            "/",
+            "prefix + z"
+          ]
+        },
+        {
+          "desc": "Siguiente layout",
+          "keys": [
+            "prefix + Space"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Ventanas",
+      "tag": "tabs de tmux",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Nueva ventana",
+          "keys": [
+            "prefix + c"
+          ],
+          "hot": [
+            "prefix + c"
+          ]
+        },
+        {
+          "desc": "Ir a ventana 1–9",
+          "keys": [
+            "prefix + 1..9"
+          ]
+        },
+        {
+          "desc": "Siguiente / última",
+          "keys": [
+            "prefix + n",
+            "/",
+            "prefix + l"
+          ]
+        },
+        {
+          "desc": "Renombrar",
+          "keys": [
+            "prefix + ,"
+          ]
+        },
+        {
+          "desc": "Cerrar ventana",
+          "keys": [
+            "prefix + &"
+          ]
+        },
+        {
+          "desc": "Lista de ventanas",
+          "keys": [
+            "prefix + w"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Copy mode vi",
+      "tag": "selección",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Entrar a copy mode",
+          "keys": [
+            "prefix + ["
+          ],
+          "hot": [
+            "prefix + ["
+          ]
+        },
+        {
+          "desc": "Empezar selección",
+          "keys": [
+            "v"
+          ],
+          "hot": [
+            "v"
+          ]
+        },
+        {
+          "desc": "Selección rectangular",
+          "keys": [
+            "Ctrl+V"
+          ],
+          "hot": [
+            "Ctrl+V"
+          ]
+        },
+        {
+          "desc": "Copiar y salir",
+          "keys": [
+            "y"
+          ],
+          "hot": [
+            "y"
+          ]
+        },
+        {
+          "desc": "Salir de copy mode",
+          "keys": [
+            "q"
+          ]
+        },
+        {
+          "desc": "Pegar",
+          "keys": [
+            "prefix + ]"
+          ]
+        },
+        {
+          "desc": "Thumbs",
+          "keys": [
+            "prefix + H"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Sesiones",
+      "tag": "cambiar y saltar",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Árbol de sesiones",
+          "keys": [
+            "prefix + s"
+          ],
+          "hot": [
+            "prefix + s"
+          ]
+        },
+        {
+          "desc": "Última sesión",
+          "keys": [
+            "prefix + b"
+          ]
+        },
+        {
+          "desc": "fzf / sesh",
+          "keys": [
+            "prefix + f",
+            "/",
+            "prefix + t"
+          ]
+        },
+        {
+          "desc": "Menú de proyectos",
+          "keys": [
+            "prefix + p"
+          ]
+        },
+        {
+          "desc": "Detach",
+          "keys": [
+            "prefix + d"
+          ]
+        },
+        {
+          "desc": "proyecto A / proyecto B / ~/.config",
+          "keys": [
+            "prefix + M",
+            "prefix + L",
+            "prefix + C"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Herramientas",
+      "tag": "popups",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Terminal flotante fish",
+          "keys": [
+            "prefix + T"
+          ]
+        },
+        {
+          "desc": "Popup de chat",
+          "keys": [
+            "Ctrl+G"
+          ]
+        },
+        {
+          "desc": "Workmux dashboard",
+          "keys": [
+            "prefix + Ctrl+W"
+          ]
+        },
+        {
+          "desc": "Workmux sidebar",
+          "keys": [
+            "prefix + Ctrl+T"
+          ]
+        },
+        {
+          "desc": "Cheatsheet",
+          "keys": [
+            "prefix + h"
+          ],
+          "hot": [
+            "prefix + h"
+          ]
+        },
+        {
+          "desc": "Recargar config",
+          "keys": [
+            "prefix + r"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Sin prefix",
+      "tag": "siempre activas",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Pane izquierda / abajo / arriba / derecha",
+          "keys": [
+            "Ctrl+H",
+            "Ctrl+J",
+            "Ctrl+K",
+            "Ctrl+L"
+          ]
+        },
+        {
+          "desc": "Resize",
+          "keys": [
+            "Alt+Shift+HJKL"
+          ]
+        },
+        {
+          "desc": "Chat popup",
+          "keys": [
+            "Ctrl+G"
+          ]
+        },
+        {
+          "desc": "RAlt tap = prefix",
+          "keys": [
+            "RAlt"
+          ]
+        },
+        {
+          "desc": "Caps mantenido + Space = prefix",
+          "keys": [
+            "Caps",
+            "+",
+            "Space"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Ctrl+Space",
+      "desc": "Prefix de tmux (C-b está desactivado)",
+      "group": "Prefix"
+    },
+    {
+      "keys": "Ctrl+Space Ctrl+Space",
+      "desc": "Enviar el prefix a la aplicación",
+      "group": "Prefix"
+    },
+    {
+      "keys": "RAlt tap",
+      "desc": "Kanata: tap de Alt derecho = prefix Ctrl+Space",
+      "group": "Prefix"
+    },
+    {
+      "keys": "Caps hold + Space",
+      "desc": "Kanata: Caps mantenido es Ctrl, así Caps+Space es el prefix",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + r",
+      "desc": "Recargar ~/.config/tmux/tmux.conf",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + h",
+      "desc": "Cheatsheet flotante de tmux",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + |",
+      "desc": "Split vertical, mismo directorio",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + -",
+      "desc": "Split horizontal, mismo directorio",
+      "group": "Panes"
+    },
+    {
+      "keys": "Ctrl+H / Ctrl+J / Ctrl+K / Ctrl+L",
+      "desc": "Moverse entre panes (pasa la tecla si hay vim/helix)",
+      "group": "Panes"
+    },
+    {
+      "keys": "Alt+Shift+H / J / K / L",
+      "desc": "Redimensionar pane (bind M-H/J/K/L)",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + x",
+      "desc": "Cerrar pane (pide confirmación)",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + z",
+      "desc": "Zoom del pane",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + o / prefix + ;",
+      "desc": "Pane siguiente / último",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + { / prefix + }",
+      "desc": "Intercambiar panes",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + !",
+      "desc": "Convertir pane en ventana",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + q",
+      "desc": "Mostrar números de pane",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + Space",
+      "desc": "Siguiente layout",
+      "group": "Panes"
+    },
+    {
+      "keys": "prefix + c",
+      "desc": "Nueva ventana, mismo directorio",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + 1..9",
+      "desc": "Ir a la ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + n / prefix + l",
+      "desc": "Ventana siguiente / última",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + ,",
+      "desc": "Renombrar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + &",
+      "desc": "Cerrar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + w",
+      "desc": "Lista de ventanas",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "prefix + [",
+      "desc": "Entrar a copy mode",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "v",
+      "desc": "Copy mode vi: empezar selección",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "Ctrl+V",
+      "desc": "Copy mode vi: selección rectangular",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "y",
+      "desc": "Copy mode vi: copiar selección y salir (wl-copy)",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "q",
+      "desc": "Copy mode vi: salir",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "prefix + ]",
+      "desc": "Pegar",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "prefix + y",
+      "desc": "Copiar la línea (tmux-yank)",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "prefix + H",
+      "desc": "tmux-thumbs",
+      "group": "Copy mode"
+    },
+    {
+      "keys": "prefix + s",
+      "desc": "Árbol de sesiones por uso reciente",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + b",
+      "desc": "Última sesión",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + f",
+      "desc": "Cambiar sesión con fzf",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + t",
+      "desc": "Selector sesh",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + p",
+      "desc": "Menú de proyectos",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + d",
+      "desc": "Detach",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + $",
+      "desc": "Renombrar sesión",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + M",
+      "desc": "Sesión proyecto A",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + L",
+      "desc": "Sesión proyecto B",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + C",
+      "desc": "Sesión ~/.config",
+      "group": "Sesiones"
+    },
+    {
+      "keys": "prefix + T",
+      "desc": "Terminal flotante fish",
+      "group": "Herramientas"
+    },
+    {
+      "keys": "Ctrl+G",
+      "desc": "Popup de chat",
+      "group": "Herramientas"
+    },
+    {
+      "keys": "prefix + Ctrl+W",
+      "desc": "Dashboard workmux",
+      "group": "Herramientas"
+    },
+    {
+      "keys": "prefix + Ctrl+T",
+      "desc": "Sidebar workmux",
+      "group": "Herramientas"
+    }
+  ]
+}

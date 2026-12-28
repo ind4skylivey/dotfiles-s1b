@@ -1,0 +1,956 @@
+{
+  "id": "emacs",
+  "title": "EMACS",
+  "subtitle": "Doom · leader SPC · ~/.doom.d/cheatsheet.el y binds propios de config.el",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "SPC",
+      "SPC ?",
+      "SPC h j",
+      "SPC SPC"
+    ]
+  },
+  "footer": {
+    "badge": "DOOM · SPC",
+    "left": "SPC h j abre el cheatsheet dentro de Emacs · SPC ? menús",
+    "right": "fuente: ~/.doom.d/cheatsheet.el"
+  },
+  "cards": [
+    {
+      "title": "01 · Empezar",
+      "tag": "leader SPC",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Menú leader",
+          "keys": [
+            "SPC"
+          ],
+          "hot": [
+            "SPC"
+          ]
+        },
+        {
+          "desc": "Ayuda de teclas",
+          "keys": [
+            "SPC ?"
+          ],
+          "hot": [
+            "SPC ?"
+          ]
+        },
+        {
+          "desc": "Cheatsheet",
+          "keys": [
+            "SPC h j"
+          ],
+          "hot": [
+            "SPC h j"
+          ]
+        },
+        {
+          "desc": "Dashboard",
+          "keys": [
+            "SPC b h"
+          ]
+        },
+        {
+          "desc": "M-x / cancelar",
+          "keys": [
+            "SPC :",
+            "/",
+            "C-g"
+          ]
+        },
+        {
+          "desc": "Buscar archivo en proyecto",
+          "keys": [
+            "SPC SPC"
+          ],
+          "hot": [
+            "SPC SPC"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Evil",
+      "tag": "mover y editar",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Moverse",
+          "keys": [
+            "h",
+            "j",
+            "k",
+            "l"
+          ]
+        },
+        {
+          "desc": "Insertar / visual",
+          "keys": [
+            "i",
+            "/",
+            "v"
+          ]
+        },
+        {
+          "desc": "Yank / cortar / cambiar",
+          "keys": [
+            "y",
+            "d",
+            "c"
+          ]
+        },
+        {
+          "desc": "Deshacer / rehacer",
+          "keys": [
+            "u",
+            "/",
+            "C-r"
+          ]
+        },
+        {
+          "desc": "Buscar",
+          "keys": [
+            "/",
+            "/",
+            "n"
+          ]
+        },
+        {
+          "desc": "Comentar línea",
+          "keys": [
+            "SPC -"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Archivos y buffers",
+      "tag": "proyecto",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Find file / recientes",
+          "keys": [
+            "SPC .",
+            "/",
+            "SPC f r"
+          ]
+        },
+        {
+          "desc": "Guardar",
+          "keys": [
+            "SPC f s"
+          ]
+        },
+        {
+          "desc": "Copiar ruta / borrar",
+          "keys": [
+            "SPC f y",
+            "/",
+            "SPC f D"
+          ]
+        },
+        {
+          "desc": "Buffers del workspace",
+          "keys": [
+            "SPC ,"
+          ]
+        },
+        {
+          "desc": "Cerrar buffer",
+          "keys": [
+            "SPC b k"
+          ]
+        },
+        {
+          "desc": "Proyecto / archivo",
+          "keys": [
+            "SPC p p",
+            "/",
+            "SPC p f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Ventanas y workspaces",
+      "tag": "layout",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Split vertical / horizontal",
+          "keys": [
+            "SPC w v",
+            "/",
+            "SPC w s"
+          ]
+        },
+        {
+          "desc": "Mover foco",
+          "keys": [
+            "SPC w h j k l"
+          ]
+        },
+        {
+          "desc": "Cerrar / solo esta",
+          "keys": [
+            "SPC w d",
+            "/",
+            "SPC w C-o"
+          ]
+        },
+        {
+          "desc": "Workspaces",
+          "keys": [
+            "SPC TAB TAB"
+          ]
+        },
+        {
+          "desc": "Nuevo workspace eshell",
+          "keys": [
+            "SPC TAB n",
+            "/",
+            "SPC TAB N"
+          ]
+        },
+        {
+          "desc": "Ir a workspace",
+          "keys": [
+            "SPC TAB 1..9"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Código, git, debug",
+      "tag": "LSP",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Definición / referencias",
+          "keys": [
+            "gd",
+            "/",
+            "SPC c D"
+          ]
+        },
+        {
+          "desc": "Code action / rename",
+          "keys": [
+            "SPC c a",
+            "/",
+            "SPC c r"
+          ]
+        },
+        {
+          "desc": "Magit",
+          "keys": [
+            "SPC g g"
+          ],
+          "hot": [
+            "SPC g g"
+          ]
+        },
+        {
+          "desc": "Range-diff",
+          "keys": [
+            "SPC g x"
+          ]
+        },
+        {
+          "desc": "Debugger / breakpoint",
+          "keys": [
+            "SPC d d",
+            "/",
+            "SPC d b"
+          ]
+        },
+        {
+          "desc": "Yazi en vterm",
+          "keys": [
+            "SPC o y"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Org, toggles, ayuda",
+      "tag": "notas",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Capture / agenda",
+          "keys": [
+            "SPC n n",
+            "/",
+            "SPC n a"
+          ]
+        },
+        {
+          "desc": "Tema claro/oscuro",
+          "keys": [
+            "SPC t L"
+          ]
+        },
+        {
+          "desc": "Wrap / números",
+          "keys": [
+            "SPC t w",
+            "/",
+            "SPC t l"
+          ]
+        },
+        {
+          "desc": "Qué hace una tecla",
+          "keys": [
+            "SPC h k"
+          ]
+        },
+        {
+          "desc": "Salir de Emacs",
+          "keys": [
+            "SPC q q"
+          ]
+        },
+        {
+          "desc": "Terminal vterm",
+          "keys": [
+            "SPC o t"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "SPC",
+      "desc": "Esperar 0.3s: menú",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC ?",
+      "desc": "Hub de ayuda de teclas",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC h j",
+      "desc": "Cheatsheet flotante",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC b h",
+      "desc": "Dashboard",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC `",
+      "desc": "Volver al buffer anterior",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC b k",
+      "desc": "Cerrar buffer",
+      "group": "Empezar"
+    },
+    {
+      "keys": "ESC / C-g",
+      "desc": "Cancelar",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC :",
+      "desc": "M-x",
+      "group": "Empezar"
+    },
+    {
+      "keys": "SPC q f",
+      "desc": "Cerrar frame (daemon)",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q q",
+      "desc": "Salir de Emacs",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q r",
+      "desc": "Reiniciar y restaurar",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q R",
+      "desc": "Reiniciar",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q s / l",
+      "desc": "Quicksave / cargar",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q S / L",
+      "desc": "Guardar / cargar sesión",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "SPC q d",
+      "desc": "Reiniciar servidor",
+      "group": "Salir / sesión"
+    },
+    {
+      "keys": "h j k l",
+      "desc": "Izquierda abajo arriba derecha",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "w / b / e",
+      "desc": "Palabra adelante / atrás / final",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "0 / ^ / $",
+      "desc": "Inicio de línea / texto / final",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "gg / G",
+      "desc": "Arriba / abajo del buffer",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "C-d / C-u",
+      "desc": "Media página abajo / arriba",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "%",
+      "desc": "Paréntesis correspondiente",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "f x / t x",
+      "desc": "Saltar a / antes de x",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "C-o / C-i",
+      "desc": "Salto atrás / adelante",
+      "group": "Evil mover"
+    },
+    {
+      "keys": "i / a / o",
+      "desc": "Insertar / añadir / nueva línea",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "I / A / O",
+      "desc": "Inicio / final de línea / arriba",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "v / V / C-v",
+      "desc": "Visual carácter / línea / bloque",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "y / d / c",
+      "desc": "Yank / cortar / cambiar",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "yy / dd / cc",
+      "desc": "Línea entera",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "p / P",
+      "desc": "Pegar después / antes",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "u / C-r",
+      "desc": "Deshacer / rehacer",
+      "group": "Evil editar"
+    },
+    {
+      "keys": ".",
+      "desc": "Repetir",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "gc",
+      "desc": "Comentar",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "> / <",
+      "desc": "Indentar / desindentar",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "SPC -",
+      "desc": "Comentar línea",
+      "group": "Evil editar"
+    },
+    {
+      "keys": "/ / ?",
+      "desc": "Buscar adelante / atrás",
+      "group": "Buscar"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Siguiente / anterior",
+      "group": "Buscar"
+    },
+    {
+      "keys": "*",
+      "desc": "Palabra bajo el cursor",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC s s",
+      "desc": "Buscar en el buffer",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC /",
+      "desc": "Buscar en el proyecto",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC *",
+      "desc": "Símbolo en el proyecto",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC s i",
+      "desc": "imenu",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC s u",
+      "desc": "Árbol de undo (vundo)",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC s m",
+      "desc": "Saltar a bookmark",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC s l",
+      "desc": "Abrir link con hints",
+      "group": "Buscar"
+    },
+    {
+      "keys": "SPC SPC",
+      "desc": "Archivo en el proyecto",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC .",
+      "desc": "Buscar archivo",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f r",
+      "desc": "Archivos recientes",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f s",
+      "desc": "Guardar",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f S",
+      "desc": "Guardar como",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f R",
+      "desc": "Renombrar / mover",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f D",
+      "desc": "Borrar archivo",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f U",
+      "desc": "sudo este archivo",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f y",
+      "desc": "Copiar ruta",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC f p",
+      "desc": "Config privada",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC o -",
+      "desc": "Dired aquí",
+      "group": "Archivos"
+    },
+    {
+      "keys": "SPC ,",
+      "desc": "Buffers del workspace",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC <",
+      "desc": "Todos los buffers",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b n / p",
+      "desc": "Siguiente / anterior",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b k",
+      "desc": "Cerrar buffer",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b O",
+      "desc": "Cerrar los otros",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b N",
+      "desc": "Buffer vacío nuevo",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b x",
+      "desc": "Scratch",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b r",
+      "desc": "Revertir",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC b i",
+      "desc": "ibuffer",
+      "group": "Buffers"
+    },
+    {
+      "keys": "SPC w v / s",
+      "desc": "Split vertical / horizontal",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w h j k l",
+      "desc": "Mover foco",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w H J K L",
+      "desc": "Mover ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w d",
+      "desc": "Cerrar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w C-o",
+      "desc": "Solo esta ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w =",
+      "desc": "Balancear",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w w",
+      "desc": "Siguiente ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC w x",
+      "desc": "Intercambiar",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "SPC TAB TAB",
+      "desc": "Mostrar workspaces",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB 1..9",
+      "desc": "Ir al workspace",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB [ / ]",
+      "desc": "Anterior / siguiente",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB n",
+      "desc": "Nuevo + eshell",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB N",
+      "desc": "Nuevo con nombre + eshell",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB r",
+      "desc": "Renombrar",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC TAB d",
+      "desc": "Cerrar workspace",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "SPC p p",
+      "desc": "Cambiar proyecto",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC p f",
+      "desc": "Buscar archivo",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC p r",
+      "desc": "Recientes del proyecto",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC p b",
+      "desc": "Buffers del proyecto",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC p c",
+      "desc": "Compilar",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC p T",
+      "desc": "Test",
+      "group": "Proyectos"
+    },
+    {
+      "keys": "SPC c d / gd",
+      "desc": "Ir a definición",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c D",
+      "desc": "Referencias",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c k / K",
+      "desc": "Documentación",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c a",
+      "desc": "Code action",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c r",
+      "desc": "Renombrar símbolo",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c f",
+      "desc": "Formatear",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC c x",
+      "desc": "Lista de diagnósticos",
+      "group": "Código / LSP"
+    },
+    {
+      "keys": "SPC d d",
+      "desc": "Iniciar debugger",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC d b",
+      "desc": "Breakpoint",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC d c",
+      "desc": "Continuar",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC d n",
+      "desc": "Siguiente",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC d s / o",
+      "desc": "Entrar / salir",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC d q",
+      "desc": "Salir del debug",
+      "group": "Debug"
+    },
+    {
+      "keys": "SPC g g",
+      "desc": "Magit status",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC g b",
+      "desc": "Checkout branch",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC g B",
+      "desc": "Blame",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC g L",
+      "desc": "Log de este archivo",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC g s",
+      "desc": "Stage hunk",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC g x",
+      "desc": "Range-diff de dos rangos",
+      "group": "Git"
+    },
+    {
+      "keys": "SPC o t / T",
+      "desc": "vterm popup / aquí",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC o e / E",
+      "desc": "eshell popup / aquí",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC o y",
+      "desc": "Yazi",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC o p",
+      "desc": "Treemacs",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC o D",
+      "desc": "Docker",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC o A",
+      "desc": "Agenda",
+      "group": "Abrir / terminales"
+    },
+    {
+      "keys": "SPC X / SPC n n",
+      "desc": "Capture",
+      "group": "Notas / Org"
+    },
+    {
+      "keys": "SPC n a",
+      "desc": "Agenda",
+      "group": "Notas / Org"
+    },
+    {
+      "keys": "SPC n t",
+      "desc": "Lista de TODO",
+      "group": "Notas / Org"
+    },
+    {
+      "keys": "SPC n s",
+      "desc": "Buscar notas",
+      "group": "Notas / Org"
+    },
+    {
+      "keys": "TAB",
+      "desc": "Plegar heading",
+      "group": "Notas / Org"
+    },
+    {
+      "keys": "SPC t k",
+      "desc": "Barra de teclas de contexto",
+      "group": "Toggles"
+    },
+    {
+      "keys": "SPC t z / Z",
+      "desc": "Zen / zen pantalla completa",
+      "group": "Toggles"
+    },
+    {
+      "keys": "SPC t L",
+      "desc": "Tema claro/oscuro",
+      "group": "Toggles"
+    },
+    {
+      "keys": "SPC t w",
+      "desc": "Ajuste de línea",
+      "group": "Toggles"
+    },
+    {
+      "keys": "SPC t l",
+      "desc": "Números de línea",
+      "group": "Toggles"
+    },
+    {
+      "keys": "SPC h k",
+      "desc": "Qué hace una tecla",
+      "group": "Ayuda"
+    },
+    {
+      "keys": "SPC h f / v",
+      "desc": "Describir función / variable",
+      "group": "Ayuda"
+    },
+    {
+      "keys": "SPC h m",
+      "desc": "Modos actuales",
+      "group": "Ayuda"
+    },
+    {
+      "keys": "SPC i s",
+      "desc": "Snippet",
+      "group": "Ayuda"
+    },
+    {
+      "keys": "SPC i y",
+      "desc": "Pegar del kill ring",
+      "group": "Ayuda"
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "id": "nvim",
+  "title": "NVIM",
+  "subtitle": "NvChad · leader Space · ~/.config/nvim/KEYBINDINGS.md y mappings.lua",
+  "starter": {
+    "label": "Leader:",
+    "keys": [
+      "Space",
+      "jk",
+      "<leader>ff"
+    ]
+  },
+  "footer": {
+    "badge": "NVIM · LEADER SPACE",
+    "left": "Space y espera muestra which-key",
+    "right": "fuente: KEYBINDINGS.md + mappings.lua"
+  },
+  "cards": [
+    {
+      "title": "01 · Navegación",
+      "tag": "ventanas",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Modo comando",
+          "keys": [
+            ";"
+          ],
+          "hot": [
+            ";"
+          ]
+        },
+        {
+          "desc": "Salir de insert",
+          "keys": [
+            "jk"
+          ],
+          "hot": [
+            "jk"
+          ]
+        },
+        {
+          "desc": "Entre ventanas",
+          "keys": [
+            "Ctrl+HJKL"
+          ]
+        },
+        {
+          "desc": "Scroll suave",
+          "keys": [
+            "Ctrl+U",
+            "/",
+            "Ctrl+D"
+          ]
+        },
+        {
+          "desc": "Página suave",
+          "keys": [
+            "Ctrl+B",
+            "/",
+            "Ctrl+F"
+          ]
+        },
+        {
+          "desc": "Cursor arriba / centro / abajo",
+          "keys": [
+            "zt",
+            "zz",
+            "zb"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Archivos y búsqueda",
+      "tag": "telescope",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Explorador Oil",
+          "keys": [
+            "<leader>e"
+          ],
+          "hot": [
+            "<leader>e"
+          ]
+        },
+        {
+          "desc": "Buscar archivos",
+          "keys": [
+            "<leader>ff"
+          ],
+          "hot": [
+            "<leader>ff"
+          ]
+        },
+        {
+          "desc": "Live grep",
+          "keys": [
+            "<leader>fw"
+          ]
+        },
+        {
+          "desc": "Buffers / recientes",
+          "keys": [
+            "<leader>fb",
+            "/",
+            "<leader>fo"
+          ]
+        },
+        {
+          "desc": "Buscar / siguiente",
+          "keys": [
+            "/",
+            "/",
+            "n"
+          ]
+        },
+        {
+          "desc": "Limpiar highlights",
+          "keys": [
+            "<leader>ch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · LSP",
+      "tag": "código",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Definición / hover",
+          "keys": [
+            "gd",
+            "/",
+            "K"
+          ],
+          "hot": [
+            "gd"
+          ]
+        },
+        {
+          "desc": "Referencias / implementación",
+          "keys": [
+            "gr",
+            "/",
+            "gi"
+          ]
+        },
+        {
+          "desc": "Code action / rename",
+          "keys": [
+            "<leader>ca",
+            "/",
+            "<leader>rn"
+          ]
+        },
+        {
+          "desc": "Formatear",
+          "keys": [
+            "<leader>fm"
+          ]
+        },
+        {
+          "desc": "Diagnósticos",
+          "keys": [
+            "[d",
+            "/",
+            "]d"
+          ]
+        },
+        {
+          "desc": "Outline",
+          "keys": [
+            "<leader>cs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Git, debug, IA",
+      "tag": "herramientas",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Lazygit / blame",
+          "keys": [
+            "<leader>gg",
+            "/",
+            "<leader>gb"
+          ]
+        },
+        {
+          "desc": "Breakpoint / continuar",
+          "keys": [
+            "<leader>db",
+            "/",
+            "<leader>dc"
+          ]
+        },
+        {
+          "desc": "Step into / out / over",
+          "keys": [
+            "<leader>di",
+            "<leader>do",
+            "<leader>dO"
+          ]
+        },
+        {
+          "desc": "AI chat",
+          "keys": [
+            "<leader>ac"
+          ]
+        },
+        {
+          "desc": "Nuevo chat IA",
+          "keys": [
+            "<leader>an"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Lenguajes",
+      "tag": "python php rust",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Python venv",
+          "keys": [
+            "<leader>pv"
+          ]
+        },
+        {
+          "desc": "Laravel Artisan / rutas",
+          "keys": [
+            "<leader>la",
+            "/",
+            "<leader>lr"
+          ]
+        },
+        {
+          "desc": "Rust actions / run / test",
+          "keys": [
+            "<leader>rc",
+            "<leader>rr",
+            "<leader>rt"
+          ]
+        },
+        {
+          "desc": "Mason",
+          "keys": [
+            "<leader>M",
+            "/",
+            "<leader>pm"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · UI y buffers",
+      "tag": "zen",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Zen mode",
+          "keys": [
+            "<leader>zz"
+          ]
+        },
+        {
+          "desc": "Tema claro/oscuro",
+          "keys": [
+            "<leader>tt"
+          ],
+          "hot": [
+            "<leader>tt"
+          ]
+        },
+        {
+          "desc": "Terminal horizontal / vertical",
+          "keys": [
+            "<leader>h",
+            "/",
+            "<leader>v"
+          ]
+        },
+        {
+          "desc": "Cerrar buffer",
+          "keys": [
+            "<leader>x"
+          ]
+        },
+        {
+          "desc": "Buffer siguiente / anterior",
+          "keys": [
+            "Tab",
+            "/",
+            "Shift+Tab"
+          ]
+        },
+        {
+          "desc": "Nuevo buffer",
+          "keys": [
+            "<leader>b"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": ";",
+      "desc": "Entrar a modo comando",
+      "group": "Navegación"
+    },
+    {
+      "keys": "jk",
+      "desc": "Salir de insert",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Ctrl+H/J/K/L",
+      "desc": "Moverse entre ventanas",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Ctrl+U / Ctrl+D",
+      "desc": "Scroll suave arriba / abajo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Ctrl+B / Ctrl+F",
+      "desc": "Página suave arriba / abajo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "zt / zz / zb",
+      "desc": "Cursor arriba / centro / abajo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "<leader>e",
+      "desc": "Explorador Oil",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>ff",
+      "desc": "Buscar archivos",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fa",
+      "desc": "Buscar todos, incluidos ocultos",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fw",
+      "desc": "Live grep",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fb",
+      "desc": "Buscar buffers",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fh",
+      "desc": "Help tags",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fo",
+      "desc": "Archivos recientes",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>fz",
+      "desc": "Buscar en el buffer",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "/",
+      "desc": "Buscar adelante",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "?",
+      "desc": "Buscar atrás",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Siguiente / anterior",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "<leader>ch",
+      "desc": "Limpiar highlights",
+      "group": "Archivos y búsqueda"
+    },
+    {
+      "keys": "gd",
+      "desc": "Ir a definición",
+      "group": "LSP"
+    },
+    {
+      "keys": "gD",
+      "desc": "Ir a declaración",
+      "group": "LSP"
+    },
+    {
+      "keys": "gi",
+      "desc": "Ir a implementación",
+      "group": "LSP"
+    },
+    {
+      "keys": "gr",
+      "desc": "Referencias",
+      "group": "LSP"
+    },
+    {
+      "keys": "K",
+      "desc": "Hover",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>ca",
+      "desc": "Code actions",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>rn",
+      "desc": "Renombrar símbolo",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>fm",
+      "desc": "Formatear",
+      "group": "LSP"
+    },
+    {
+      "keys": "[d / ]d",
+      "desc": "Diagnóstico anterior / siguiente",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>ds",
+      "desc": "Símbolos del documento",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>ws",
+      "desc": "Símbolos del workspace",
+      "group": "LSP"
+    },
+    {
+      "keys": "gpd",
+      "desc": "Preview de definición",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>cs",
+      "desc": "Outline de símbolos",
+      "group": "LSP"
+    },
+    {
+      "keys": "<leader>ac",
+      "desc": "Toggle AI chat",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>an",
+      "desc": "Nuevo chat IA",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>aa",
+      "desc": "Menú de acciones IA",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>gb",
+      "desc": "Git blame",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>go",
+      "desc": "Git browse",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>gg",
+      "desc": "Lazygit",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>db",
+      "desc": "Breakpoint",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>dc",
+      "desc": "Continuar / iniciar debug",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>di",
+      "desc": "Step into",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>do",
+      "desc": "Step out",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>dO",
+      "desc": "Step over",
+      "group": "IA, git, debug"
+    },
+    {
+      "keys": "<leader>pv",
+      "desc": "Elegir virtualenv Python",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>la",
+      "desc": "Laravel Artisan",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>lr",
+      "desc": "Rutas Laravel",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>rc",
+      "desc": "Rust code actions",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>rr",
+      "desc": "Rust runnables",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>rt",
+      "desc": "Rust tests",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>zz",
+      "desc": "Zen mode",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>tt",
+      "desc": "Alternar s1b-neon claro/oscuro",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>M / <leader>pm",
+      "desc": "Mason",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>h / <leader>v",
+      "desc": "Terminal horizontal / vertical",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>x",
+      "desc": "Cerrar buffer",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "Tab / Shift+Tab",
+      "desc": "Buffer siguiente / anterior",
+      "group": "Lenguajes y UI"
+    },
+    {
+      "keys": "<leader>b",
+      "desc": "Nuevo buffer",
+      "group": "Lenguajes y UI"
+    }
+  ]
+}

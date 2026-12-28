@@ -1,0 +1,454 @@
+{
+  "id": "tuios",
+  "title": "TUIOS",
+  "subtitle": "Multiplexor · ~/.config/tuios/config.toml · leader Ctrl+B",
+  "starter": {
+    "label": "Leader:",
+    "keys": [
+      "Ctrl+B",
+      "n",
+      "?"
+    ]
+  },
+  "footer": {
+    "badge": "TUIOS · Ctrl+B",
+    "left": "Esc vuelve a modo ventana · i entra a terminal",
+    "right": "fuente: config.toml keybindings"
+  },
+  "cards": [
+    {
+      "title": "01 · Prefix",
+      "tag": "Ctrl+B",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Leader",
+          "keys": [
+            "Ctrl+B"
+          ],
+          "hot": [
+            "Ctrl+B"
+          ]
+        },
+        {
+          "desc": "Ayuda / keybinds",
+          "keys": [
+            "prefix + ?",
+            "/",
+            "prefix + k"
+          ]
+        },
+        {
+          "desc": "Nueva / cerrar ventana",
+          "keys": [
+            "prefix + c",
+            "/",
+            "prefix + x"
+          ]
+        },
+        {
+          "desc": "Detach / salir",
+          "keys": [
+            "prefix + d",
+            "/",
+            "prefix + q"
+          ]
+        },
+        {
+          "desc": "Paleta / ajustes",
+          "keys": [
+            "prefix + P",
+            "/",
+            "prefix + ,"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Ventanas",
+      "tag": "window mode",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Nueva ventana",
+          "keys": [
+            "n"
+          ],
+          "hot": [
+            "n"
+          ]
+        },
+        {
+          "desc": "Cerrar",
+          "keys": [
+            "w",
+            "/",
+            "x"
+          ]
+        },
+        {
+          "desc": "Renombrar / zoom",
+          "keys": [
+            "r",
+            "/",
+            "z"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior",
+          "keys": [
+            "Tab",
+            "/",
+            "Shift+Tab"
+          ]
+        },
+        {
+          "desc": "Ir a ventana",
+          "keys": [
+            "1..9"
+          ]
+        },
+        {
+          "desc": "Minimizar",
+          "keys": [
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Modos",
+      "tag": "terminal",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Modo terminal",
+          "keys": [
+            "i",
+            "/",
+            "Enter"
+          ],
+          "hot": [
+            "i"
+          ]
+        },
+        {
+          "desc": "Modo ventana",
+          "keys": [
+            "Esc"
+          ],
+          "hot": [
+            "Esc"
+          ]
+        },
+        {
+          "desc": "Ayuda",
+          "keys": [
+            "?"
+          ]
+        },
+        {
+          "desc": "Salir",
+          "keys": [
+            "q"
+          ]
+        },
+        {
+          "desc": "Ajustes",
+          "keys": [
+            ","
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Layout",
+      "tag": "splits",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Foco abajo / arriba",
+          "keys": [
+            "j",
+            "/",
+            "k"
+          ]
+        },
+        {
+          "desc": "Snap izquierda / derecha",
+          "keys": [
+            "h",
+            "/",
+            "l"
+          ]
+        },
+        {
+          "desc": "Split horizontal / vertical",
+          "keys": [
+            "-",
+            "/",
+            "|"
+          ]
+        },
+        {
+          "desc": "Tiling / fullscreen",
+          "keys": [
+            "t",
+            "/",
+            "f"
+          ]
+        },
+        {
+          "desc": "Igualar / rotar",
+          "keys": [
+            "=",
+            "/",
+            "R"
+          ]
+        },
+        {
+          "desc": "Intercambiar",
+          "keys": [
+            "H",
+            "J",
+            "K",
+            "L"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Workspaces",
+      "tag": "alt",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Cambiar workspace",
+          "keys": [
+            "Alt+1..9"
+          ],
+          "hot": [
+            "Alt+1..9"
+          ]
+        },
+        {
+          "desc": "Mover y seguir",
+          "keys": [
+            "Alt+Shift+1..9"
+          ]
+        },
+        {
+          "desc": "Prefix workspace",
+          "keys": [
+            "prefix + w"
+          ]
+        },
+        {
+          "desc": "Selector",
+          "keys": [
+            "prefix + W"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Prefix útil",
+      "tag": "sesión",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Scrollback",
+          "keys": [
+            "prefix + s"
+          ]
+        },
+        {
+          "desc": "Sidebar",
+          "keys": [
+            "prefix + b"
+          ]
+        },
+        {
+          "desc": "Selección",
+          "keys": [
+            "prefix + ["
+          ]
+        },
+        {
+          "desc": "Scratch",
+          "keys": [
+            "prefix + g"
+          ]
+        },
+        {
+          "desc": "Sesiones",
+          "keys": [
+            "prefix + S"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Ctrl+B",
+      "desc": "Leader / prefix de tuios",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + ?",
+      "desc": "Ayuda",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + k",
+      "desc": "Gestor de keybinds",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + d",
+      "desc": "Detach",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + q",
+      "desc": "Salir",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + c",
+      "desc": "Nueva ventana",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + x",
+      "desc": "Cerrar ventana",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + ,",
+      "desc": "Ajustes",
+      "group": "Prefix"
+    },
+    {
+      "keys": "prefix + P",
+      "desc": "Paleta de comandos",
+      "group": "Prefix"
+    },
+    {
+      "keys": "n",
+      "desc": "Nueva ventana (window mode)",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "w / x",
+      "desc": "Cerrar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "r",
+      "desc": "Renombrar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "z",
+      "desc": "Zoom",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Tab / Shift+Tab",
+      "desc": "Ventana siguiente / anterior",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "1..9",
+      "desc": "Seleccionar ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "m / M",
+      "desc": "Minimizar / restaurar todas",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "i / Enter",
+      "desc": "Entrar a modo terminal",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Volver a modo ventana",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "q",
+      "desc": "Salir",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "?",
+      "desc": "Ayuda",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "j / k",
+      "desc": "Foco abajo / arriba",
+      "group": "Layout"
+    },
+    {
+      "keys": "h / l",
+      "desc": "Snap izquierda / derecha",
+      "group": "Layout"
+    },
+    {
+      "keys": "- / |",
+      "desc": "Split horizontal / vertical",
+      "group": "Layout"
+    },
+    {
+      "keys": "t",
+      "desc": "Alternar tiling",
+      "group": "Layout"
+    },
+    {
+      "keys": "f",
+      "desc": "Snap pantalla completa",
+      "group": "Layout"
+    },
+    {
+      "keys": "=",
+      "desc": "Igualar splits",
+      "group": "Layout"
+    },
+    {
+      "keys": "H J K L",
+      "desc": "Intercambiar ventana",
+      "group": "Layout"
+    },
+    {
+      "keys": "R",
+      "desc": "Rotar split",
+      "group": "Layout"
+    },
+    {
+      "keys": "Alt+1..9",
+      "desc": "Cambiar workspace",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "Alt+Shift+1..9",
+      "desc": "Mover y seguir al workspace",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "prefix + w",
+      "desc": "Prefix de workspace",
+      "group": "Workspaces"
+    },
+    {
+      "keys": "prefix + W",
+      "desc": "Selector de workspaces",
+      "group": "Workspaces"
+    }
+  ]
+}

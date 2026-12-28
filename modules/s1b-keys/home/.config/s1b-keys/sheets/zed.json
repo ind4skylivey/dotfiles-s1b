@@ -1,0 +1,531 @@
+{
+  "id": "zed",
+  "title": "ZED",
+  "subtitle": "Keymap propio · ~/.config/zed/keymap.json · modo vim, leader Space",
+  "starter": {
+    "label": "Leader:",
+    "keys": [
+      "Space Space",
+      "Space g g"
+    ]
+  },
+  "footer": {
+    "badge": "ZED",
+    "left": "Leader Space en modo normal vim",
+    "right": "fuente: ~/.config/zed/keymap.json"
+  },
+  "cards": [
+    {
+      "title": "01 · Panes",
+      "tag": "workspace",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Pane abajo / arriba / derecha",
+          "keys": [
+            "Ctrl+J",
+            "Ctrl+K",
+            "Ctrl+L"
+          ]
+        },
+        {
+          "desc": "Pane izquierda",
+          "keys": [
+            "Ctrl+H"
+          ],
+          "hot": [
+            "Ctrl+H"
+          ]
+        },
+        {
+          "desc": "Dock inferior / derecho",
+          "keys": [
+            "Ctrl+/",
+            "/",
+            "Ctrl+\\"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Archivos",
+      "tag": "finder",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "File finder",
+          "keys": [
+            "Space Space"
+          ],
+          "hot": [
+            "Space Space"
+          ]
+        },
+        {
+          "desc": "Nuevo archivo / recientes",
+          "keys": [
+            "Space f n",
+            "/",
+            "Space f p"
+          ]
+        },
+        {
+          "desc": "Archivo alterno / cerrar",
+          "keys": [
+            "Space b b",
+            "/",
+            "Space b d"
+          ]
+        },
+        {
+          "desc": "Item siguiente / anterior",
+          "keys": [
+            "] b",
+            "/",
+            "[ b"
+          ]
+        },
+        {
+          "desc": "Ir al item",
+          "keys": [
+            "Space 1..5"
+          ]
+        },
+        {
+          "desc": "Tab switcher",
+          "keys": [
+            "Space ,"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Splits y git",
+      "tag": "lazygit",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Split derecha / abajo",
+          "keys": [
+            "Space w v",
+            "/",
+            "Space w s"
+          ]
+        },
+        {
+          "desc": "Cerrar todos",
+          "keys": [
+            "Space w c"
+          ]
+        },
+        {
+          "desc": "Lazygit",
+          "keys": [
+            "Space g g"
+          ],
+          "hot": [
+            "Space g g"
+          ]
+        },
+        {
+          "desc": "Diff / blame / restore",
+          "keys": [
+            "Space g d",
+            "Space g b",
+            "Space g r"
+          ]
+        },
+        {
+          "desc": "Hunks",
+          "keys": [
+            "] h",
+            "/",
+            "[ h"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Buscar y código",
+      "tag": "LSP",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Buscar en workspace",
+          "keys": [
+            "Space /"
+          ],
+          "hot": [
+            "Space /"
+          ]
+        },
+        {
+          "desc": "Buscar en buffer",
+          "keys": [
+            "Space s w"
+          ]
+        },
+        {
+          "desc": "Outline / diagnósticos",
+          "keys": [
+            "Space s s",
+            "/",
+            "Space s d"
+          ]
+        },
+        {
+          "desc": "Definición / referencias",
+          "keys": [
+            "g d",
+            "/",
+            "g r"
+          ]
+        },
+        {
+          "desc": "Actions / rename / format",
+          "keys": [
+            "Space c a",
+            "Space c r",
+            "Space c f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Paneles",
+      "tag": "docks",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Dock izquierdo / inferior",
+          "keys": [
+            "Space e",
+            "/",
+            "Space t"
+          ]
+        },
+        {
+          "desc": "Assistant / inline",
+          "keys": [
+            "Space a a",
+            "/",
+            "Space a e"
+          ]
+        },
+        {
+          "desc": "Inlay / wrap",
+          "keys": [
+            "Space u i",
+            "/",
+            "Space u w"
+          ]
+        },
+        {
+          "desc": "Preview markdown",
+          "keys": [
+            "Space m p"
+          ]
+        },
+        {
+          "desc": "Salir",
+          "keys": [
+            "Space q q"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Project panel",
+      "tag": "explorador",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Moverse",
+          "keys": [
+            "h",
+            "j",
+            "k",
+            "l"
+          ]
+        },
+        {
+          "desc": "Nuevo archivo / carpeta",
+          "keys": [
+            "a",
+            "/",
+            "A"
+          ]
+        },
+        {
+          "desc": "Renombrar / borrar",
+          "keys": [
+            "r",
+            "/",
+            "d"
+          ]
+        },
+        {
+          "desc": "Abrir",
+          "keys": [
+            "Enter",
+            "/",
+            "o"
+          ]
+        },
+        {
+          "desc": "Cerrar panel",
+          "keys": [
+            "q"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Ctrl+J / Ctrl+K / Ctrl+L",
+      "desc": "Pane abajo / arriba / derecha",
+      "group": "Workspace"
+    },
+    {
+      "keys": "Ctrl+H",
+      "desc": "Pane izquierda (modo normal vim)",
+      "group": "Workspace"
+    },
+    {
+      "keys": "Ctrl+/",
+      "desc": "Alternar dock inferior",
+      "group": "Workspace"
+    },
+    {
+      "keys": "Ctrl+\\",
+      "desc": "Alternar dock derecho",
+      "group": "Workspace"
+    },
+    {
+      "keys": "Space Space / Space f f",
+      "desc": "File finder",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space f n",
+      "desc": "Nuevo archivo",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space f p",
+      "desc": "Proyectos recientes",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space b b",
+      "desc": "Archivo alterno",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space b d",
+      "desc": "Cerrar item activo",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space b n",
+      "desc": "Nuevo archivo",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space b q",
+      "desc": "Cerrar items inactivos",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "] b / [ b",
+      "desc": "Item siguiente / anterior",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space 1..5",
+      "desc": "Ir al item",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space 0",
+      "desc": "Último item",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space ,",
+      "desc": "Tab switcher",
+      "group": "Archivos y buffers"
+    },
+    {
+      "keys": "Space w v",
+      "desc": "Split a la derecha",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space w s",
+      "desc": "Split abajo",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space w c / Space w d",
+      "desc": "Cerrar todos los items",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space g g",
+      "desc": "Lanzar lazygit",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space g d",
+      "desc": "Diff",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space g b",
+      "desc": "Blame",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space g r",
+      "desc": "Restore",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "] h / [ h",
+      "desc": "Hunk siguiente / anterior",
+      "group": "Ventanas y git"
+    },
+    {
+      "keys": "Space s g / Space /",
+      "desc": "Búsqueda del workspace",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space s w",
+      "desc": "Buscar en el buffer",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space s d",
+      "desc": "Diagnósticos",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space s s",
+      "desc": "Outline",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space c a",
+      "desc": "Code actions",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space c r",
+      "desc": "Rename",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space c f",
+      "desc": "Format",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "g d",
+      "desc": "Ir a definición",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "g D",
+      "desc": "Definición en split",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "g i",
+      "desc": "Implementación",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "g r",
+      "desc": "Referencias",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "] d / [ d",
+      "desc": "Diagnóstico siguiente / anterior",
+      "group": "Buscar y código"
+    },
+    {
+      "keys": "Space e",
+      "desc": "Dock izquierdo",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space t",
+      "desc": "Dock inferior",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space a a",
+      "desc": "Assistant",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space a e",
+      "desc": "Inline assist",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space u i",
+      "desc": "Inlay hints",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space u w",
+      "desc": "Soft wrap",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space m p",
+      "desc": "Preview markdown",
+      "group": "Paneles"
+    },
+    {
+      "keys": "Space q q",
+      "desc": "Salir de Zed",
+      "group": "Paneles"
+    },
+    {
+      "keys": "j k / j j",
+      "desc": "Insert: volver a normal",
+      "group": "Paneles"
+    },
+    {
+      "keys": "h/j/k/l",
+      "desc": "Project panel: colapsar / siguiente / anterior / expandir",
+      "group": "Project panel"
+    },
+    {
+      "keys": "a / A",
+      "desc": "Project panel: nuevo archivo / directorio",
+      "group": "Project panel"
+    },
+    {
+      "keys": "r / d",
+      "desc": "Project panel: renombrar / borrar",
+      "group": "Project panel"
+    },
+    {
+      "keys": "Enter / o",
+      "desc": "Project panel: abrir",
+      "group": "Project panel"
+    },
+    {
+      "keys": "q",
+      "desc": "Project panel: cerrar dock",
+      "group": "Project panel"
+    }
+  ]
+}

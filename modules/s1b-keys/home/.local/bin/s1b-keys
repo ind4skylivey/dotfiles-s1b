@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""s1b-keys — buscador híbrido de atajos + láminas PNG S1B Neon."""
+from __future__ import annotations
+
+import json
+import os
+import select
+import shutil
+import subprocess
+import sys
+import termios
+import tty
+from pathlib import Path
+
+ROOT = Path.home() / ".config" / "s1b-keys"
+SHEETS = ROOT / "sheets"
+IMAGES = ROOT / "images"
+
+FZF_COLORS = (
+    "bg:#0d0a12,bg+:#1d1530,fg:#eef0f8,fg+:#ffffff,"
+    "hl:#00d4ff,hl+:#ff2d78,info:#d04dff,prompt:#00ff41,"
+    "pointer:#ff2d78,marker:#00ff41,spinner:#00d4ff,"
+    "header:#a9a4bd,border:#d04dff"
+)
+
+ORDER = [
+    "niri", "tmux", "kitty", "yazi", "emacs", "nvim", "surfingkeys",
+    "startpage", "omarchytv", "qutebrowser", "zed", "tuios", "rmpc", "kanata",
+]
+
+C = {
+    "cyan": "\033[38;2;0;212;255m",
+    "violet": "\033[38;2;208;77;255m",
+    "pink": "\033[38;2;255;45;120m",
+    "green": "\033[38;2;0;255;65m",
+    "amber": "\033[38;2;255;184;77m",
+    "ice": "\033[38;2;122;162;247m",
+    "dim": "\033[38;2;169;164;189m",
+    "fg": "\033[38;2;238;240;248m",
+    "bold": "\033[1m",
+    "reset": "\033[0m",
+}
+
+
+def load_sheets():
+    sheets = []
+    if not SHEETS.is_dir():
+        sys.exit(f"s1b-keys: no existe {SHEETS}")
+    found = {p.stem: p for p in SHEETS.glob("*.json")}
+    names = [n for n in ORDER if n in found] + sorted(n for n in found if n not in ORDER)
+    for name in names:
+        data = json.loads(found[name].read_text(encoding="utf-8"))
+        data.setdefault("id", name)
+        sheets.append(data)
+    return sheets
+
+
+def png_for(sheet_id: str) -> Path:
+    return IMAGES / f"{sheet_id}.png"
+
+
+def rows_for(sheets):
+    rows = []
+    for sheet in sheets:
+        sid = sheet["id"]
+        label = sheet.get("label") or sid
+        for item in sheet.get("bindings", []):
+            keys = str(item.get("keys", "")).strip()
+            desc = str(item.get("desc", "")).strip()
+            group = str(item.get("group", "")).strip()
+            display = f"[{label}]  {keys}  —  {desc}"
+            if group:
+                display += f"  ·  {group}"
+            rows.append((display, sid, keys, desc))
+    return rows
+
+
+def fzf(lines, prompt, header, extra=None):
+    if not shutil.which("fzf"):
+        sys.exit("s1b-keys: falta fzf")
+    cmd = [
+        "fzf",
+        "--ansi",
+        "--height=100%",
+        "--layout=reverse",
+        "--border=rounded",
+        "--info=inline",
+        f"--prompt={prompt}",
+        f"--header={header}",
+        f"--color={FZF_COLORS}",
+        "--delimiter=\t",
+        "--with-nth=1",
+    ]
+    if extra:
+        cmd.extend(extra)
+    proc = subprocess.run(cmd, input="\n".join(lines) + "\n", text=True, stdout=subprocess.PIPE)
+    if proc.returncode not in (0, 1):
+        return None
+    out = proc.stdout
+    if not out.strip():
+        return None
+    return out
+
+
+def clear():
+    sys.stdout.write("\033[2J\033[H")
+    sys.stdout.flush()
+
+
+def show_png(path: Path):
+    clear()
+    if not path.is_file():
+        print(f"s1b-keys: no está la lámina {path}")
+        return
+    kitten = shutil.which("kitten")
+    if kitten and sys.stdout.isatty():
+        subprocess.run([kitten, "icat", "--clear", "--align=center", str(path)])
+    else:
+        print(f"lámina: {path}")
+
+
+def read_key():
+    fd = sys.stdin.fileno()
+    old = termios.tcgetattr(fd)
+    try:
+        tty.setraw(fd)
+        ch = os.read(fd, 1)
+        if ch == b"\x1b":
+            ready, _, _ = select.select([fd], [], [], 0.05)
+            if not ready:
+                return "esc"
+            seq = os.read(fd, 2)
+            if seq == b"[C":
+                return "right"
+            if seq == b"[D":
+                return "left"
+            if seq == b"[A":
+                return "up"
+            if seq == b"[B":
+                return "down"
+            return "esc"
+        if ch in (b"\r", b"\n"):
+            return "enter"
+        if ch == b"\x03":
+            return "esc"
+        try:
+            return ch.decode("utf-8", "ignore")
+        except Exception:
+            return ""
+    finally:
+        termios.tcsetattr(fd, termios.TCSADRAIN, old)
+
+
+def view_gallery(ids, start=0):
+    if not ids:
+        return
+    i = start % len(ids)
+    if not sys.stdin.isatty():
+        show_png(png_for(ids[i]))
+        print(png_for(ids[i]))
+        return
+    while True:
+        show_png(png_for(ids[i]))
+        label = ids[i]
+        sys.stdout.write(
+            f"\n  {C['dim']}{label}  {i+1}/{len(ids)}   "
+            f"Enter/Esc/q volver · n/p o ←/→ siguiente/anterior lámina{C['reset']}\n"
+        )
+        sys.stdout.flush()
+        key = read_key()
+        if key in ("enter", "esc", "q", "Q"):
+            clear()
+            return
+        if key in ("n", "N", "right", "l", " "):
+            i = (i + 1) % len(ids)
+        elif key in ("p", "P", "left", "h"):
+            i = (i - 1) % len(ids)
+
+
+def pick_category(sheets, prompt="lámina> "):
+    lines = []
+    for s in sheets:
+        lines.append(f"{s['id']}\t{s['id']}")
+    out = fzf(lines, prompt, "Enter abre la lámina · Esc vuelve", ["--expect=enter"])
+    if not out:
+        return None
+    parts = out.splitlines()
+    chosen = parts[-1].split("\t")[0].strip()
+    return chosen or None
+
+
+def copy_text(text: str):
+    if not shutil.which("wl-copy"):
+        return False
+    subprocess.run(["wl-copy"], input=text, text=True, check=False)
+    return True
+
+
+def search_loop(sheets):
+    rows = rows_for(sheets)
+    ids = [s["id"] for s in sheets]
+    lines = [f"{disp}\t{sid}\t{keys}\t{desc}" for disp, sid, keys, desc in rows]
+    header = "Enter lámina · Ctrl-G galería · Ctrl-Y copiar · Esc salir"
+    while True:
+        out = fzf(
+            lines,
+            "keys> ",
+            header,
+            ["--expect=enter,ctrl-g,ctrl-y"],
+        )
+        if not out:
+            return
+        parts = out.splitlines()
+        key = parts[0] if parts else ""
+        selected = parts[1] if len(parts) > 1 else ""
+        if key == "ctrl-g":
+            chosen = pick_category(sheets, "galería> ")
+            if chosen and chosen in ids:
+                view_gallery(ids, ids.index(chosen))
+            continue
+        if not selected:
+            continue
+        cols = selected.split("\t")
+        sid = cols[1] if len(cols) > 1 else ""
+        keys = cols[2] if len(cols) > 2 else ""
+        desc = cols[3] if len(cols) > 3 else ""
+        if key == "ctrl-y":
+            copy_text(f"{keys}  —  {desc}".strip())
+            continue
+        if sid in ids:
+            view_gallery(ids, ids.index(sid))
+
+
+def cmd_list(sheets, category=None):
+    use_color = sys.stdout.isatty()
+    def paint(code, text):
+        return f"{code}{text}{C['reset']}" if use_color else text
+
+    shown = sheets
+    if category:
+        shown = [s for s in sheets if s["id"] == category]
+        if not shown:
+            sys.exit(f"s1b-keys: categoría desconocida: {category}")
+    for sheet in shown:
+        title = sheet["id"]
+        print(paint(C["violet"] + C["bold"], f"== {title} ==") + paint(C["dim"], f"  {len(sheet.get('bindings', []))} atajos"))
+        width = 0
+        for item in sheet.get("bindings", []):
+            width = max(width, len(str(item.get("keys", ""))))
+        width = min(max(width, 8), 42)
+        for item in sheet.get("bindings", []):
+            keys = str(item.get("keys", ""))
+            desc = str(item.get("desc", ""))
+            group = str(item.get("group", ""))
+            pad = keys.ljust(width)
+            line = f"  {paint(C['cyan'], pad)}  {paint(C['fg'], desc)}"
+            if group:
+                line += paint(C["dim"], f"  · {group}")
+            print(line)
+        print()
+
+
+def cmd_img(sheets, category=None):
+    ids = [s["id"] for s in sheets]
+    if category:
+        if category not in ids:
+            sys.exit(f"s1b-keys: categoría desconocida: {category}")
+        view_gallery(ids, ids.index(category))
+        return
+    if sys.stdin.isatty():
+        chosen = pick_category(sheets, "galería> ")
+        if chosen and chosen in ids:
+            view_gallery(ids, ids.index(chosen))
+        else:
+            view_gallery(ids, 0)
+    else:
+        view_gallery(ids, 0)
+
+
+def usage():
+    print("uso: s1b-keys [list|img] [categoria]")
+    print("     s1b-keys              buscador fzf")
+    print("     s1b-keys list [cat]   tabla")
+    print("     s1b-keys img [cat]    lámina PNG")
+
+
+def main(argv):
+    sheets = load_sheets()
+    if not argv:
+        if not sys.stdin.isatty() or not sys.stdout.isatty():
+            cmd_list(sheets)
+            return 0
+        search_loop(sheets)
+        return 0
+    cmd = argv[0]
+    if cmd in ("-h", "--help", "help"):
+        usage()
+        return 0
+    if cmd == "list":
+        cmd_list(sheets, argv[1] if len(argv) > 1 else None)
+        return 0
+    if cmd == "img":
+        cmd_img(sheets, argv[1] if len(argv) > 1 else None)
+        return 0
+    if cmd in {s["id"] for s in sheets}:
+        cmd_img(sheets, cmd)
+        return 0
+    usage()
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

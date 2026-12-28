@@ -1,0 +1,620 @@
+{
+  "id": "yazi",
+  "title": "YAZI",
+  "subtitle": "keymap.toml completo (Yazi 26.9.1) · navegación y operaciones de archivo",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "h",
+      "j",
+      "k",
+      "l",
+      "y",
+      "p",
+      "q"
+    ]
+  },
+  "footer": {
+    "badge": "YAZI 26.9.1",
+    "left": "~/.config/yazi/keymap.toml trae el mapa completo, no solo overrides",
+    "right": ", e está definido dos veces: smart-enter y ordenar por extensión"
+  },
+  "cards": [
+    {
+      "title": "01 · Navegación",
+      "tag": "vim",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Abajo / arriba",
+          "keys": [
+            "j",
+            "/",
+            "k"
+          ],
+          "hot": [
+            "j",
+            "k"
+          ]
+        },
+        {
+          "desc": "Padre / entrar",
+          "keys": [
+            "h",
+            "/",
+            "l"
+          ],
+          "hot": [
+            "h",
+            "l"
+          ]
+        },
+        {
+          "desc": "Anterior / siguiente directorio",
+          "keys": [
+            "H",
+            "/",
+            "L"
+          ]
+        },
+        {
+          "desc": "Inicio / final",
+          "keys": [
+            "gg",
+            "/",
+            "G"
+          ]
+        },
+        {
+          "desc": "Media página",
+          "keys": [
+            "Ctrl+U",
+            "/",
+            "Ctrl+D"
+          ]
+        },
+        {
+          "desc": "Salir",
+          "keys": [
+            "q"
+          ],
+          "hot": [
+            "q"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Archivos",
+      "tag": "copiar y borrar",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Abrir / abrir interactivo",
+          "keys": [
+            "o",
+            "/",
+            "O"
+          ],
+          "hot": [
+            "o"
+          ]
+        },
+        {
+          "desc": "Copiar / cortar",
+          "keys": [
+            "y",
+            "/",
+            "x"
+          ],
+          "hot": [
+            "y"
+          ]
+        },
+        {
+          "desc": "Pegar / pegar forzado",
+          "keys": [
+            "p",
+            "/",
+            "P"
+          ],
+          "hot": [
+            "p"
+          ]
+        },
+        {
+          "desc": "Papelera / borrar permanente",
+          "keys": [
+            "d",
+            "/",
+            "D"
+          ]
+        },
+        {
+          "desc": "Crear / renombrar",
+          "keys": [
+            "a",
+            "/",
+            "r"
+          ]
+        },
+        {
+          "desc": "Cancelar yank",
+          "keys": [
+            "Y",
+            "/",
+            "X"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Selección",
+      "tag": "visual",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Alternar selección",
+          "keys": [
+            "Space"
+          ]
+        },
+        {
+          "desc": "Modo visual",
+          "keys": [
+            "v",
+            "/",
+            "V"
+          ],
+          "hot": [
+            "v"
+          ]
+        },
+        {
+          "desc": "Seleccionar todo",
+          "keys": [
+            "Ctrl+A"
+          ]
+        },
+        {
+          "desc": "Invertir selección",
+          "keys": [
+            "Ctrl+R"
+          ]
+        },
+        {
+          "desc": "Ocultos",
+          "keys": [
+            "."
+          ]
+        },
+        {
+          "desc": "Spot",
+          "keys": [
+            "Tab"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Buscar y saltar",
+      "tag": "fd / rg / zoxide",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Buscar siguiente / anterior",
+          "keys": [
+            "/",
+            "/",
+            "?"
+          ],
+          "hot": [
+            "/"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior match",
+          "keys": [
+            "n",
+            "/",
+            "N"
+          ]
+        },
+        {
+          "desc": "Filtrar",
+          "keys": [
+            "f"
+          ]
+        },
+        {
+          "desc": "fd / ripgrep",
+          "keys": [
+            "s",
+            "/",
+            "S"
+          ]
+        },
+        {
+          "desc": "zoxide / fzf",
+          "keys": [
+            "z",
+            "/",
+            "Z"
+          ]
+        },
+        {
+          "desc": "Home / config / Downloads",
+          "keys": [
+            "gh",
+            "gc",
+            "gd"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Rutas y plugins",
+      "tag": "coma y punto y coma",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Copiar ruta / nombre",
+          "keys": [
+            "cc",
+            "/",
+            "cf"
+          ]
+        },
+        {
+          "desc": "Smart filter / smart paste",
+          "keys": [
+            ",f",
+            "/",
+            ",p"
+          ]
+        },
+        {
+          "desc": "Extraer / comprimir",
+          "keys": [
+            ",x",
+            "/",
+            ",c"
+          ]
+        },
+        {
+          "desc": "Preview on/off / foco",
+          "keys": [
+            ";p",
+            "/",
+            ";o"
+          ]
+        },
+        {
+          "desc": "Shell",
+          "keys": [
+            ";",
+            "/",
+            ":"
+          ]
+        },
+        {
+          "desc": "Diff",
+          "keys": [
+            ",d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Pestañas",
+      "tag": "tabs",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Nueva pestaña",
+          "keys": [
+            "t"
+          ],
+          "hot": [
+            "t"
+          ]
+        },
+        {
+          "desc": "Ir a pestaña",
+          "keys": [
+            "1..9"
+          ]
+        },
+        {
+          "desc": "Anterior / siguiente",
+          "keys": [
+            "[",
+            "/",
+            "]"
+          ]
+        },
+        {
+          "desc": "Intercambiar",
+          "keys": [
+            "{",
+            "/",
+            "}"
+          ]
+        },
+        {
+          "desc": "Tareas / ayuda",
+          "keys": [
+            "w",
+            "/",
+            "~"
+          ]
+        },
+        {
+          "desc": "Scroll preview",
+          "keys": [
+            "K",
+            "/",
+            "J"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "j / k",
+      "desc": "Cursor abajo / arriba",
+      "group": "Navegación"
+    },
+    {
+      "keys": "h / l",
+      "desc": "Directorio padre / entrar",
+      "group": "Navegación"
+    },
+    {
+      "keys": "H / L",
+      "desc": "Directorio anterior / siguiente",
+      "group": "Navegación"
+    },
+    {
+      "keys": "gg / G",
+      "desc": "Inicio / final de la lista",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Ctrl+U / Ctrl+D",
+      "desc": "Media página arriba / abajo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Ctrl+B / Ctrl+F",
+      "desc": "Página arriba / abajo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "q",
+      "desc": "Salir",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Salir de visual, limpiar selección o cancelar búsqueda",
+      "group": "Navegación"
+    },
+    {
+      "keys": "o / Enter",
+      "desc": "Abrir",
+      "group": "Archivos"
+    },
+    {
+      "keys": "O",
+      "desc": "Abrir de forma interactiva",
+      "group": "Archivos"
+    },
+    {
+      "keys": "y",
+      "desc": "Copiar (yank)",
+      "group": "Archivos"
+    },
+    {
+      "keys": "x",
+      "desc": "Cortar",
+      "group": "Archivos"
+    },
+    {
+      "keys": "p / P",
+      "desc": "Pegar / pegar sobrescribiendo",
+      "group": "Archivos"
+    },
+    {
+      "keys": "d / D",
+      "desc": "Papelera / borrar permanente",
+      "group": "Archivos"
+    },
+    {
+      "keys": "a",
+      "desc": "Crear archivo (termina en / para directorio)",
+      "group": "Archivos"
+    },
+    {
+      "keys": "r",
+      "desc": "Renombrar",
+      "group": "Archivos"
+    },
+    {
+      "keys": "Y / X",
+      "desc": "Cancelar yank",
+      "group": "Archivos"
+    },
+    {
+      "keys": "-",
+      "desc": "Enlace simbólico absoluto",
+      "group": "Archivos"
+    },
+    {
+      "keys": "_",
+      "desc": "Enlace simbólico relativo",
+      "group": "Archivos"
+    },
+    {
+      "keys": "Space",
+      "desc": "Alternar selección y bajar",
+      "group": "Selección"
+    },
+    {
+      "keys": "v / V",
+      "desc": "Modo visual / modo visual para deseleccionar",
+      "group": "Selección"
+    },
+    {
+      "keys": "Ctrl+A",
+      "desc": "Seleccionar todo",
+      "group": "Selección"
+    },
+    {
+      "keys": "Ctrl+R",
+      "desc": "Invertir selección",
+      "group": "Selección"
+    },
+    {
+      "keys": "/",
+      "desc": "Buscar siguiente por nombre",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "?",
+      "desc": "Buscar anterior",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Siguiente / anterior encontrado",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "f",
+      "desc": "Filtrar",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "s",
+      "desc": "Buscar por nombre con fd",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "S",
+      "desc": "Buscar contenido con ripgrep",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "z",
+      "desc": "Saltar con zoxide",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "Z",
+      "desc": "Saltar con fzf",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "gh / gc / gd",
+      "desc": "Ir a ~ / ~/.config / ~/Downloads",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": ".",
+      "desc": "Mostrar u ocultar archivos ocultos",
+      "group": "Buscar y saltar"
+    },
+    {
+      "keys": "cc / cd / cf / cn",
+      "desc": "Copiar ruta / directorio / nombre / nombre sin extensión",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", f",
+      "desc": "Smart filter",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", e",
+      "desc": "Smart enter, y también ordenar por extensión (hay dos binds iguales)",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", p",
+      "desc": "Smart paste",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", d",
+      "desc": "Diff entre hover y seleccionado",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", x",
+      "desc": "Extraer archivo aquí",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": ", c",
+      "desc": "Comprimir a tar.gz",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": "; p",
+      "desc": "Alternar panel de preview",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": "; o",
+      "desc": "Enfocar preview",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": "; / :",
+      "desc": "Comando de shell interactivo / bloqueante",
+      "group": "Copiar ruta y plugins"
+    },
+    {
+      "keys": "t",
+      "desc": "Nueva pestaña con el directorio actual",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "1..9",
+      "desc": "Ir a la pestaña",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "[ / ]",
+      "desc": "Pestaña anterior / siguiente",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "{ / }",
+      "desc": "Intercambiar pestaña",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "w",
+      "desc": "Gestor de tareas",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "~",
+      "desc": "Ayuda",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "K / J",
+      "desc": "Scroll del preview",
+      "group": "Pestañas y vista"
+    },
+    {
+      "keys": "Tab",
+      "desc": "Spot del archivo",
+      "group": "Pestañas y vista"
+    }
+  ]
+}

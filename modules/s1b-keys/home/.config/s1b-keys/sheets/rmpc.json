@@ -1,0 +1,367 @@
+{
+  "id": "rmpc",
+  "title": "RMPC",
+  "subtitle": "Cliente MPD · ~/.config/rmpc/config.ron · Mod+Ctrl+M lo abre flotante",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "p",
+      "j",
+      "k",
+      "?"
+    ]
+  },
+  "footer": {
+    "badge": "RMPC",
+    "left": "Mod+Ctrl+M abre rmpc flotante desde niri",
+    "right": "fuente: config.ron keybinds"
+  },
+  "cards": [
+    {
+      "title": "01 · Reproducción",
+      "tag": "global",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Pausa",
+          "keys": [
+            "p",
+            "/",
+            "Space"
+          ],
+          "hot": [
+            "p"
+          ]
+        },
+        {
+          "desc": "Stop",
+          "keys": [
+            "s"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior",
+          "keys": [
+            ">",
+            "/",
+            "<"
+          ]
+        },
+        {
+          "desc": "Seek adelante / atrás",
+          "keys": [
+            "f",
+            "/",
+            "b"
+          ]
+        },
+        {
+          "desc": "Volumen",
+          "keys": [
+            ".",
+            "/",
+            ","
+          ]
+        },
+        {
+          "desc": "Repeat / random",
+          "keys": [
+            "z",
+            "/",
+            "x"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Pestañas",
+      "tag": "tabs",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Siguiente / anterior",
+          "keys": [
+            "Tab",
+            "/",
+            "Shift+Tab"
+          ]
+        },
+        {
+          "desc": "Queue / dirs / artists",
+          "keys": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "desc": "Álbumes / playlists / search",
+          "keys": [
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "desc": "Now playing",
+          "keys": [
+            "0"
+          ],
+          "hot": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Listas",
+      "tag": "navegación",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Abajo / arriba",
+          "keys": [
+            "j",
+            "/",
+            "k"
+          ],
+          "hot": [
+            "j",
+            "k"
+          ]
+        },
+        {
+          "desc": "Izquierda / derecha",
+          "keys": [
+            "h",
+            "/",
+            "l"
+          ]
+        },
+        {
+          "desc": "Inicio / final",
+          "keys": [
+            "gg",
+            "/",
+            "G"
+          ]
+        },
+        {
+          "desc": "Buscar",
+          "keys": [
+            "/"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior resultado",
+          "keys": [
+            "n",
+            "/",
+            "N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Cola",
+      "tag": "añadir",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Añadir / añadir todo",
+          "keys": [
+            "a",
+            "/",
+            "A"
+          ]
+        },
+        {
+          "desc": "Borrar",
+          "keys": [
+            "D"
+          ]
+        },
+        {
+          "desc": "Seleccionar",
+          "keys": [
+            "Space"
+          ]
+        },
+        {
+          "desc": "Confirmar",
+          "keys": [
+            "Enter"
+          ]
+        },
+        {
+          "desc": "YouTube a la cola",
+          "keys": [
+            "Y"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Ayuda",
+      "tag": "salir",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Ayuda",
+          "keys": [
+            "?",
+            "/",
+            "~"
+          ],
+          "hot": [
+            "?"
+          ]
+        },
+        {
+          "desc": "Comando",
+          "keys": [
+            ":"
+          ]
+        },
+        {
+          "desc": "Salir",
+          "keys": [
+            "q"
+          ],
+          "hot": [
+            "q"
+          ]
+        },
+        {
+          "desc": "Info de la canción",
+          "keys": [
+            "oI"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Desde niri",
+      "tag": "flotante",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Abrir rmpc flotante",
+          "keys": [
+            "Mod+Ctrl+M"
+          ],
+          "hot": [
+            "Mod+Ctrl+M"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "q",
+      "desc": "Salir",
+      "group": "Global"
+    },
+    {
+      "keys": "? / ~",
+      "desc": "Ayuda",
+      "group": "Global"
+    },
+    {
+      "keys": ":",
+      "desc": "Modo comando",
+      "group": "Global"
+    },
+    {
+      "keys": "p / Space",
+      "desc": "Pausa",
+      "group": "Global"
+    },
+    {
+      "keys": "s",
+      "desc": "Stop",
+      "group": "Global"
+    },
+    {
+      "keys": "> / <",
+      "desc": "Siguiente / anterior",
+      "group": "Global"
+    },
+    {
+      "keys": "f / b",
+      "desc": "Adelantar / retroceder",
+      "group": "Global"
+    },
+    {
+      "keys": ". / ,",
+      "desc": "Volumen + / -",
+      "group": "Global"
+    },
+    {
+      "keys": "z / x",
+      "desc": "Repeat / random",
+      "group": "Global"
+    },
+    {
+      "keys": "Tab / Shift+Tab",
+      "desc": "Pestaña siguiente / anterior",
+      "group": "Global"
+    },
+    {
+      "keys": "1..7 / 0",
+      "desc": "Ir a pestaña",
+      "group": "Global"
+    },
+    {
+      "keys": "j / k",
+      "desc": "Abajo / arriba",
+      "group": "Navegación"
+    },
+    {
+      "keys": "h / l",
+      "desc": "Izquierda / derecha",
+      "group": "Navegación"
+    },
+    {
+      "keys": "gg / G",
+      "desc": "Inicio / final",
+      "group": "Navegación"
+    },
+    {
+      "keys": "/",
+      "desc": "Buscar",
+      "group": "Navegación"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Resultado siguiente / anterior",
+      "group": "Navegación"
+    },
+    {
+      "keys": "a / A",
+      "desc": "Añadir / añadir todo",
+      "group": "Navegación"
+    },
+    {
+      "keys": "D",
+      "desc": "Borrar",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Space",
+      "desc": "Seleccionar",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Enter",
+      "desc": "Confirmar",
+      "group": "Navegación"
+    },
+    {
+      "keys": "Y",
+      "desc": "Añadir video de YouTube a la cola",
+      "group": "Navegación"
+    }
+  ]
+}

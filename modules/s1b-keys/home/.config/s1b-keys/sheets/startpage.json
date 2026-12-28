@@ -1,0 +1,637 @@
+{
+  "id": "startpage",
+  "title": "STARTPAGE",
+  "subtitle": "127.0.0.1:7777 · ~/.local/share/startpage · hints reales de app.js",
+  "starter": {
+    "label": "Modos:",
+    "keys": [
+      "Esc",
+      "/",
+      "?",
+      "letra"
+    ]
+  },
+  "footer": {
+    "badge": "127.0.0.1:7777",
+    "left": "letra abre aquí · Shift+letra pestaña nueva · !gh !nix !nixo !hm !yt !r",
+    "right": "INSERT al enfocar la búsqueda · NORMAL fuera de ella"
+  },
+  "cards": [
+    {
+      "title": "01 · Modos",
+      "tag": "teclado de la página",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Enfocar búsqueda (INSERT)",
+          "keys": [
+            "/",
+            "·",
+            "i"
+          ],
+          "hot": [
+            "/",
+            "i"
+          ]
+        },
+        {
+          "desc": "Salir de búsqueda / cerrar ayuda",
+          "keys": [
+            "Esc"
+          ],
+          "hot": [
+            "Esc"
+          ]
+        },
+        {
+          "desc": "Abrir o cerrar ayuda",
+          "keys": [
+            "?"
+          ],
+          "hot": [
+            "?"
+          ]
+        },
+        {
+          "desc": "Abrir link por su hint",
+          "keys": [
+            "a–z",
+            "·",
+            "1–2"
+          ]
+        },
+        {
+          "desc": "Abrir hint en pestaña nueva",
+          "keys": [
+            "Shift",
+            "+",
+            "hint"
+          ]
+        },
+        {
+          "desc": "Recorrer links / abrir enfocado",
+          "keys": [
+            "Tab",
+            "/",
+            "Enter"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Dev",
+      "tag": "hints",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "GitHub",
+          "keys": [
+            "g"
+          ],
+          "hot": [
+            "g"
+          ]
+        },
+        {
+          "desc": "nixos-s1b",
+          "keys": [
+            "r"
+          ]
+        },
+        {
+          "desc": "search.nixos.org",
+          "keys": [
+            "n"
+          ]
+        },
+        {
+          "desc": "home-manager options",
+          "keys": [
+            "h"
+          ]
+        },
+        {
+          "desc": "noogle",
+          "keys": [
+            "o"
+          ]
+        },
+        {
+          "desc": "mynixos",
+          "keys": [
+            "m"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Work",
+      "tag": "hints",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Linear",
+          "keys": [
+            "l"
+          ],
+          "hot": [
+            "l"
+          ]
+        },
+        {
+          "desc": "Sentry",
+          "keys": [
+            "s"
+          ]
+        },
+        {
+          "desc": "Vibe / Le Chat",
+          "keys": [
+            "v"
+          ]
+        },
+        {
+          "desc": "Kilo Code",
+          "keys": [
+            "k"
+          ]
+        },
+        {
+          "desc": "GitLab",
+          "keys": [
+            "j"
+          ]
+        },
+        {
+          "desc": "GitHub home / GitHub org",
+          "keys": [
+            "u",
+            "/",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Security",
+      "tag": "hints",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "exploit-db",
+          "keys": [
+            "e"
+          ]
+        },
+        {
+          "desc": "CVE / NVD",
+          "keys": [
+            "c"
+          ]
+        },
+        {
+          "desc": "HackTheBox",
+          "keys": [
+            "b"
+          ]
+        },
+        {
+          "desc": "TryHackMe",
+          "keys": [
+            "t"
+          ]
+        },
+        {
+          "desc": "GTFOBins",
+          "keys": [
+            "f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Linux y personal",
+      "tag": "hints",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Arch Wiki",
+          "keys": [
+            "a"
+          ]
+        },
+        {
+          "desc": "NixOS Wiki",
+          "keys": [
+            "w"
+          ]
+        },
+        {
+          "desc": "mango",
+          "keys": [
+            "x"
+          ]
+        },
+        {
+          "desc": "about",
+          "keys": [
+            "p"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Media / daily",
+      "tag": "hints + bangs",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "YouTube",
+          "keys": [
+            "y"
+          ],
+          "hot": [
+            "y"
+          ]
+        },
+        {
+          "desc": "Reddit",
+          "keys": [
+            "d"
+          ]
+        },
+        {
+          "desc": "ProtonDB",
+          "keys": [
+            "q"
+          ]
+        },
+        {
+          "desc": "Proton Mail / Tuta Mail",
+          "keys": [
+            "1",
+            "/",
+            "2"
+          ]
+        },
+        {
+          "desc": "Bangs: GitHub, nix, HM, YT, Reddit",
+          "keys": [
+            "!gh",
+            "!nix",
+            "!hm"
+          ]
+        },
+        {
+          "desc": "También !nixo y !r",
+          "keys": [
+            "!nixo",
+            "!r"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "/",
+      "desc": "Enfocar búsqueda (modo INSERT)",
+      "group": "Modos"
+    },
+    {
+      "keys": "i",
+      "desc": "Enfocar búsqueda (igual que /)",
+      "group": "Modos"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Salir de la búsqueda, limpiar o cerrar la ayuda",
+      "group": "Modos"
+    },
+    {
+      "keys": "?",
+      "desc": "Abrir o cerrar la ayuda",
+      "group": "Modos"
+    },
+    {
+      "keys": "letra / hint",
+      "desc": "Abrir el link de esa tecla (modo NORMAL)",
+      "group": "Modos"
+    },
+    {
+      "keys": "Shift+hint",
+      "desc": "Abrir el link en pestaña nueva",
+      "group": "Modos"
+    },
+    {
+      "keys": "Tab / Enter",
+      "desc": "Recorrer links / abrir el link enfocado",
+      "group": "Modos"
+    },
+    {
+      "keys": "Enter",
+      "desc": "Buscar en DuckDuckGo, o resolver !bang / URL",
+      "group": "Búsqueda"
+    },
+    {
+      "keys": "g",
+      "desc": "Abrir GitHub",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+g",
+      "desc": "Abrir GitHub en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "r",
+      "desc": "Abrir nixos-s1b",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+r",
+      "desc": "Abrir nixos-s1b en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "n",
+      "desc": "Abrir search.nixos.org",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+n",
+      "desc": "Abrir search.nixos.org en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "h",
+      "desc": "Abrir home-manager options",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+h",
+      "desc": "Abrir home-manager options en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "o",
+      "desc": "Abrir noogle",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+o",
+      "desc": "Abrir noogle en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "m",
+      "desc": "Abrir mynixos",
+      "group": "dev"
+    },
+    {
+      "keys": "Shift+m",
+      "desc": "Abrir mynixos en pestaña nueva",
+      "group": "dev"
+    },
+    {
+      "keys": "l",
+      "desc": "Abrir Linear",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+l",
+      "desc": "Abrir Linear en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "s",
+      "desc": "Abrir Sentry",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+s",
+      "desc": "Abrir Sentry en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "v",
+      "desc": "Abrir Vibe / Le Chat",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+v",
+      "desc": "Abrir Vibe / Le Chat en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "k",
+      "desc": "Abrir Kilo Code",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+k",
+      "desc": "Abrir Kilo Code en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "j",
+      "desc": "Abrir GitLab",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+j",
+      "desc": "Abrir GitLab en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "u",
+      "desc": "Abrir GitHub (home)",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+u",
+      "desc": "Abrir GitHub (home) en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "z",
+      "desc": "Abrir GitHub org",
+      "group": "work"
+    },
+    {
+      "keys": "Shift+z",
+      "desc": "Abrir GitHub org en pestaña nueva",
+      "group": "work"
+    },
+    {
+      "keys": "e",
+      "desc": "Abrir exploit-db",
+      "group": "security"
+    },
+    {
+      "keys": "Shift+e",
+      "desc": "Abrir exploit-db en pestaña nueva",
+      "group": "security"
+    },
+    {
+      "keys": "c",
+      "desc": "Abrir CVE / NVD",
+      "group": "security"
+    },
+    {
+      "keys": "Shift+c",
+      "desc": "Abrir CVE / NVD en pestaña nueva",
+      "group": "security"
+    },
+    {
+      "keys": "b",
+      "desc": "Abrir HackTheBox",
+      "group": "security"
+    },
+    {
+      "keys": "Shift+b",
+      "desc": "Abrir HackTheBox en pestaña nueva",
+      "group": "security"
+    },
+    {
+      "keys": "t",
+      "desc": "Abrir TryHackMe",
+      "group": "security"
+    },
+    {
+      "keys": "Shift+t",
+      "desc": "Abrir TryHackMe en pestaña nueva",
+      "group": "security"
+    },
+    {
+      "keys": "f",
+      "desc": "Abrir GTFOBins",
+      "group": "security"
+    },
+    {
+      "keys": "Shift+f",
+      "desc": "Abrir GTFOBins en pestaña nueva",
+      "group": "security"
+    },
+    {
+      "keys": "a",
+      "desc": "Abrir Arch Wiki",
+      "group": "linux"
+    },
+    {
+      "keys": "Shift+a",
+      "desc": "Abrir Arch Wiki en pestaña nueva",
+      "group": "linux"
+    },
+    {
+      "keys": "w",
+      "desc": "Abrir NixOS Wiki",
+      "group": "linux"
+    },
+    {
+      "keys": "Shift+w",
+      "desc": "Abrir NixOS Wiki en pestaña nueva",
+      "group": "linux"
+    },
+    {
+      "keys": "x",
+      "desc": "Abrir mango",
+      "group": "linux"
+    },
+    {
+      "keys": "Shift+x",
+      "desc": "Abrir mango en pestaña nueva",
+      "group": "linux"
+    },
+    {
+      "keys": "y",
+      "desc": "Abrir YouTube",
+      "group": "media / daily"
+    },
+    {
+      "keys": "Shift+y",
+      "desc": "Abrir YouTube en pestaña nueva",
+      "group": "media / daily"
+    },
+    {
+      "keys": "d",
+      "desc": "Abrir Reddit",
+      "group": "media / daily"
+    },
+    {
+      "keys": "Shift+d",
+      "desc": "Abrir Reddit en pestaña nueva",
+      "group": "media / daily"
+    },
+    {
+      "keys": "q",
+      "desc": "Abrir ProtonDB",
+      "group": "media / daily"
+    },
+    {
+      "keys": "Shift+q",
+      "desc": "Abrir ProtonDB en pestaña nueva",
+      "group": "media / daily"
+    },
+    {
+      "keys": "1",
+      "desc": "Abrir Proton Mail",
+      "group": "media / daily"
+    },
+    {
+      "keys": "Shift+1",
+      "desc": "Abrir Proton Mail en pestaña nueva",
+      "group": "media / daily"
+    },
+    {
+      "keys": "2",
+      "desc": "Abrir Tuta Mail",
+      "group": "media / daily"
+    },
+    {
+      "keys": "Shift+2",
+      "desc": "Abrir Tuta Mail en pestaña nueva",
+      "group": "media / daily"
+    },
+    {
+      "keys": "p",
+      "desc": "Abrir about",
+      "group": "personal"
+    },
+    {
+      "keys": "Shift+p",
+      "desc": "Abrir about en pestaña nueva",
+      "group": "personal"
+    },
+    {
+      "keys": "!gh",
+      "desc": "Prefijo de búsqueda: GitHub",
+      "group": "Bangs"
+    },
+    {
+      "keys": "!nix",
+      "desc": "Prefijo de búsqueda: nixpkgs",
+      "group": "Bangs"
+    },
+    {
+      "keys": "!nixo",
+      "desc": "Prefijo de búsqueda: opciones NixOS",
+      "group": "Bangs"
+    },
+    {
+      "keys": "!hm",
+      "desc": "Prefijo de búsqueda: home-manager",
+      "group": "Bangs"
+    },
+    {
+      "keys": "!yt",
+      "desc": "Prefijo de búsqueda: YouTube",
+      "group": "Bangs"
+    },
+    {
+      "keys": "!r",
+      "desc": "Prefijo de búsqueda: Reddit",
+      "group": "Bangs"
+    }
+  ]
+}

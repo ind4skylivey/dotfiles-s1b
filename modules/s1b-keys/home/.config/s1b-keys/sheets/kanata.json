@@ -1,0 +1,207 @@
+{
+  "id": "kanata",
+  "title": "KANATA",
+  "subtitle": "RK R75 · ~/.config/kanata/kanata.kbd · capas de teclado",
+  "starter": {
+    "label": "Capas:",
+    "keys": [
+      "Caps",
+      "Space",
+      "RAlt"
+    ]
+  },
+  "footer": {
+    "badge": "KANATA",
+    "left": "Caps tap = Esc, Caps hold = Ctrl",
+    "right": "RAlt tap = prefix tmux"
+  },
+  "cards": [
+    {
+      "title": "01 · Caps",
+      "tag": "tap / hold",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Tap: Escape",
+          "keys": [
+            "Caps"
+          ],
+          "hot": [
+            "Caps"
+          ]
+        },
+        {
+          "desc": "Hold: Ctrl",
+          "keys": [
+            "Caps"
+          ]
+        },
+        {
+          "desc": "Hold + Space = prefix tmux",
+          "keys": [
+            "Caps",
+            "+",
+            "Space"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Espacio",
+      "tag": "capa nav",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Tap: espacio",
+          "keys": [
+            "Space"
+          ],
+          "hot": [
+            "Space"
+          ]
+        },
+        {
+          "desc": "Hold: capa nav",
+          "keys": [
+            "Space"
+          ]
+        },
+        {
+          "desc": "Flechas",
+          "keys": [
+            "Space",
+            "+",
+            "HJKL"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Capa nav",
+      "tag": "mientras Space",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Izquierda / abajo / arriba / derecha",
+          "keys": [
+            "H",
+            "J",
+            "K",
+            "L"
+          ]
+        },
+        {
+          "desc": "Inicio / Fin",
+          "keys": [
+            "U",
+            "/",
+            "O"
+          ]
+        },
+        {
+          "desc": "RePag / AvPag",
+          "keys": [
+            "I",
+            "/",
+            "P"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Alt derecho",
+      "tag": "tmux",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Tap: prefix Ctrl+Space",
+          "keys": [
+            "RAlt"
+          ],
+          "hot": [
+            "RAlt"
+          ]
+        },
+        {
+          "desc": "Hold: Alt derecho",
+          "keys": [
+            "RAlt"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Teclado",
+      "tag": "hardware",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Teclado RK R75",
+          "keys": [
+            "RK R75"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Relación",
+      "tag": "tmux",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Prefix configurado en tmux",
+          "keys": [
+            "Ctrl+Space"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Caps tap",
+      "desc": "Escape",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Caps hold",
+      "desc": "Ctrl",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Space tap",
+      "desc": "Espacio",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Space hold",
+      "desc": "Capa nav: HJKL flechas, U/O Inicio/Fin, I/P RePag/AvPag",
+      "group": "Kanata"
+    },
+    {
+      "keys": "RAlt tap",
+      "desc": "Prefix de tmux (Ctrl+Space)",
+      "group": "Kanata"
+    },
+    {
+      "keys": "RAlt hold",
+      "desc": "Alt derecho",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Space hold + H/J/K/L",
+      "desc": "Flechas izquierda / abajo / arriba / derecha",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Space hold + U / O",
+      "desc": "Inicio / Fin",
+      "group": "Kanata"
+    },
+    {
+      "keys": "Space hold + I / P",
+      "desc": "RePag / AvPag",
+      "group": "Kanata"
+    }
+  ]
+}
