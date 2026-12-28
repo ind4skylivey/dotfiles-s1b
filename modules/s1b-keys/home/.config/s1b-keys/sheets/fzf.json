@@ -1,0 +1,360 @@
+{
+  "id": "fzf",
+  "title": "FZF",
+  "subtitle": "S1B Neon · fish ~/.config/fish/conf.d/s1b-fzf.fish · fd + bat + eza",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "Ctrl+T",
+      "Ctrl+R",
+      "Alt+C"
+    ]
+  },
+  "footer": {
+    "badge": "FZF",
+    "left": "Ctrl+T archivos · Ctrl+R historial · Alt+C carpetas",
+    "right": "fuente: ~/.config/fish/conf.d/s1b-fzf.fish"
+  },
+  "cards": [
+    {
+      "title": "01 · En fish",
+      "tag": "prompt",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Buscar archivos y pegarlos en la línea",
+          "keys": [
+            "Ctrl+T"
+          ],
+          "hot": [
+            "Ctrl+T"
+          ]
+        },
+        {
+          "desc": "Buscar en el historial de comandos",
+          "keys": [
+            "Ctrl+R"
+          ],
+          "hot": [
+            "Ctrl+R"
+          ]
+        },
+        {
+          "desc": "Saltar a una carpeta (cd)",
+          "keys": [
+            "Alt+C"
+          ],
+          "hot": [
+            "Alt+C"
+          ]
+        },
+        {
+          "desc": "Completar con fzf (fuzzy)",
+          "keys": [
+            "Shift+Tab"
+          ]
+        },
+        {
+          "desc": "Autocompletar nativo de fish",
+          "keys": [
+            "Tab"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Dentro de fzf",
+      "tag": "moverse",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Aceptar la selección",
+          "keys": [
+            "Enter"
+          ]
+        },
+        {
+          "desc": "Cancelar y volver al prompt",
+          "keys": [
+            "Esc"
+          ]
+        },
+        {
+          "desc": "Subir / bajar en la lista",
+          "keys": [
+            "Up",
+            "/",
+            "Down"
+          ]
+        },
+        {
+          "desc": "Subir / bajar (estilo emacs)",
+          "keys": [
+            "Ctrl+P",
+            "/",
+            "Ctrl+N"
+          ]
+        },
+        {
+          "desc": "Borrar la búsqueda",
+          "keys": [
+            "Ctrl+U"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Preview y copia",
+      "tag": "vista previa",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Mostrar / ocultar la vista previa",
+          "keys": [
+            "Ctrl+/"
+          ],
+          "hot": [
+            "Ctrl+/"
+          ]
+        },
+        {
+          "desc": "Copiar la selección al portapapeles",
+          "keys": [
+            "Ctrl+Y"
+          ],
+          "hot": [
+            "Ctrl+Y"
+          ]
+        },
+        {
+          "desc": "Ctrl+T previsualiza con bat",
+          "keys": [
+            "Ctrl+T"
+          ]
+        },
+        {
+          "desc": "Alt+C previsualiza el árbol con eza",
+          "keys": [
+            "Alt+C"
+          ]
+        },
+        {
+          "desc": "Ctrl+Y copia solo en Ctrl+T y Alt+C",
+          "keys": [
+            "Ctrl+Y"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Multi-selección",
+      "tag": "Ctrl+T y Ctrl+R",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Marcar / desmarcar y bajar",
+          "keys": [
+            "Tab"
+          ]
+        },
+        {
+          "desc": "Marcar / desmarcar y subir",
+          "keys": [
+            "Shift+Tab"
+          ]
+        },
+        {
+          "desc": "Insertar todos los archivos marcados",
+          "keys": [
+            "Enter"
+          ]
+        },
+        {
+          "desc": "Alt+C elige una sola carpeta",
+          "keys": [
+            "Alt+C"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Overlays de kitty",
+      "tag": "kitty.conf",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Elegir host SSH con fzf",
+          "keys": [
+            "Ctrl+Alt+S"
+          ]
+        },
+        {
+          "desc": "Buscar procesos con fzf",
+          "keys": [
+            "Ctrl+Alt+P"
+          ]
+        },
+        {
+          "desc": "Elegir rama de git con fzf",
+          "keys": [
+            "Ctrl+Alt+B"
+          ]
+        },
+        {
+          "desc": "Elegir archivos (kitten, sin fzf)",
+          "keys": [
+            "Ctrl+Alt+7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · s1b-keys",
+      "tag": "comando keys",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Buscador de todos tus atajos",
+          "keys": [
+            "keys"
+          ],
+          "hot": [
+            "keys"
+          ]
+        },
+        {
+          "desc": "Abrir láminas PNG",
+          "keys": [
+            "keys",
+            "img"
+          ]
+        },
+        {
+          "desc": "Abrir la lámina de la categoría",
+          "keys": [
+            "Enter"
+          ]
+        },
+        {
+          "desc": "Galería de láminas",
+          "keys": [
+            "Ctrl+G"
+          ]
+        },
+        {
+          "desc": "Copiar el atajo seleccionado",
+          "keys": [
+            "Ctrl+Y"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Ctrl+T",
+      "desc": "Buscar archivos (fd, preview bat) y pegarlos en la línea",
+      "group": "fish"
+    },
+    {
+      "keys": "Ctrl+R",
+      "desc": "Buscar en el historial de comandos",
+      "group": "fish"
+    },
+    {
+      "keys": "Alt+C",
+      "desc": "Saltar a una carpeta con cd (preview eza)",
+      "group": "fish"
+    },
+    {
+      "keys": "Shift+Tab",
+      "desc": "Completar con fzf en el prompt",
+      "group": "fish"
+    },
+    {
+      "keys": "Tab",
+      "desc": "Autocompletar nativo de fish",
+      "group": "fish"
+    },
+    {
+      "keys": "Enter",
+      "desc": "Aceptar la selección",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Cancelar fzf",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Up / Down",
+      "desc": "Moverse en la lista",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Ctrl+P / Ctrl+N",
+      "desc": "Moverse en la lista",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Ctrl+/",
+      "desc": "Mostrar u ocultar la vista previa",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Ctrl+Y",
+      "desc": "Copiar la selección (Ctrl+T y Alt+C)",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Tab",
+      "desc": "Marcar o desmarcar y bajar (multi-selección)",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Shift+Tab",
+      "desc": "Marcar o desmarcar y subir (multi-selección)",
+      "group": "dentro de fzf"
+    },
+    {
+      "keys": "Ctrl+Alt+S",
+      "desc": "Overlay SSH con fzf",
+      "group": "kitty"
+    },
+    {
+      "keys": "Ctrl+Alt+P",
+      "desc": "Overlay procesos con fzf",
+      "group": "kitty"
+    },
+    {
+      "keys": "Ctrl+Alt+B",
+      "desc": "Overlay ramas de git con fzf",
+      "group": "kitty"
+    },
+    {
+      "keys": "keys",
+      "desc": "Buscador fzf de todos los atajos",
+      "group": "s1b-keys"
+    },
+    {
+      "keys": "keys img",
+      "desc": "Abrir las láminas PNG",
+      "group": "s1b-keys"
+    },
+    {
+      "keys": "Enter",
+      "desc": "Abrir la lámina de la categoría",
+      "group": "s1b-keys"
+    },
+    {
+      "keys": "Ctrl+G",
+      "desc": "Galería de láminas",
+      "group": "s1b-keys"
+    },
+    {
+      "keys": "Ctrl+Y",
+      "desc": "Copiar el atajo seleccionado",
+      "group": "s1b-keys"
+    }
+  ]
+}

@@ -1,0 +1,924 @@
+{
+  "id": "niri",
+  "title": "NIRI",
+  "subtitle": "Atajos reales de ~/.config/niri/modules/keybinds.kdl · Mod = Super",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "Mod+X",
+      "Mod+HJKL",
+      "Mod+Q",
+      "Mod+Space"
+    ]
+  },
+  "footer": {
+    "badge": "NIRI",
+    "left": "Mod+Shift+/ abre el overlay de keybindings · OmarchyTV está en su propia lámina",
+    "right": "fuente: modules/keybinds.kdl + Alt+Tab en decorations.kdl"
+  },
+  "cards": [
+    {
+      "title": "01 · Ventanas / Foco",
+      "tag": "vim + flechas",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Columna izquierda / derecha",
+          "keys": [
+            "Mod+H",
+            "/",
+            "Mod+;"
+          ],
+          "hot": [
+            "Mod+H"
+          ]
+        },
+        {
+          "desc": "Ventana abajo / arriba",
+          "keys": [
+            "Mod+J",
+            "/",
+            "Mod+K"
+          ],
+          "hot": [
+            "Mod+J",
+            "Mod+K"
+          ]
+        },
+        {
+          "desc": "También con flechas",
+          "keys": [
+            "Mod+←↓↑→"
+          ]
+        },
+        {
+          "desc": "Primera / última columna",
+          "keys": [
+            "Mod+Home",
+            "/",
+            "Mod+End"
+          ]
+        },
+        {
+          "desc": "Cerrar ventana",
+          "keys": [
+            "Mod+Q"
+          ],
+          "hot": [
+            "Mod+Q"
+          ]
+        },
+        {
+          "desc": "Overview / Alt+Tab",
+          "keys": [
+            "Mod+Tab",
+            "/",
+            "Alt+Tab"
+          ]
+        },
+        {
+          "desc": "Ventana o workspace arriba/abajo",
+          "keys": [
+            "Mod+Alt+↑↓"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Workspaces / Monitores",
+      "tag": "1–10",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Ir al workspace",
+          "keys": [
+            "Mod+1..0"
+          ],
+          "hot": [
+            "Mod+1..0"
+          ]
+        },
+        {
+          "desc": "Mover solo la ventana",
+          "keys": [
+            "Mod+Shift+1..0"
+          ]
+        },
+        {
+          "desc": "Mover la columna",
+          "keys": [
+            "Mod+Ctrl+1..0"
+          ]
+        },
+        {
+          "desc": "Workspace abajo / arriba",
+          "keys": [
+            "Mod+U",
+            "/",
+            "Mod+I"
+          ]
+        },
+        {
+          "desc": "Workspace anterior",
+          "keys": [
+            "Mod+Grave"
+          ]
+        },
+        {
+          "desc": "Foco a otro monitor",
+          "keys": [
+            "Mod+Shift+Ctrl+←↓↑→"
+          ]
+        },
+        {
+          "desc": "Mover workspace de monitor",
+          "keys": [
+            "Mod+Shift+Ctrl+HJKL"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Apps / Launchers",
+      "tag": "abrir",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Terminal / terminal aquí",
+          "keys": [
+            "Mod+X",
+            "/",
+            "Mod+Return"
+          ],
+          "hot": [
+            "Mod+X"
+          ]
+        },
+        {
+          "desc": "Scratchpad",
+          "keys": [
+            "Mod+'"
+          ]
+        },
+        {
+          "desc": "Emacs / archivos / Zen",
+          "keys": [
+            "Mod+E",
+            "Mod+F",
+            "Mod+B"
+          ]
+        },
+        {
+          "desc": "Fuzzel / paleta fz",
+          "keys": [
+            "Mod+Space",
+            "/",
+            "Mod+A"
+          ],
+          "hot": [
+            "Mod+Space"
+          ]
+        },
+        {
+          "desc": "Clipboard / ventanas / niri",
+          "keys": [
+            "Mod+Shift+B",
+            "Mod+Shift+V",
+            "Mod+Shift+N"
+          ]
+        },
+        {
+          "desc": "Strata / rmpc flotante",
+          "keys": [
+            "Mod+Z",
+            "/",
+            "Mod+Ctrl+M"
+          ]
+        },
+        {
+          "desc": "Qutebrowser / OCR",
+          "keys": [
+            "Mod+Shift+F",
+            "/",
+            "Mod+Shift+O"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Capturas / Media",
+      "tag": "pantalla y audio",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Captura / pantalla completa",
+          "keys": [
+            "Mod+P",
+            "/",
+            "Mod+Shift+P"
+          ],
+          "hot": [
+            "Mod+P"
+          ]
+        },
+        {
+          "desc": "Captura al portapapeles",
+          "keys": [
+            "Mod+Ctrl+P"
+          ]
+        },
+        {
+          "desc": "Anotar región",
+          "keys": [
+            "Print",
+            "/",
+            "Mod+Ctrl+S"
+          ]
+        },
+        {
+          "desc": "Grabar pantalla",
+          "keys": [
+            "Mod+G"
+          ]
+        },
+        {
+          "desc": "Selector de color",
+          "keys": [
+            "Mod+Shift+Z"
+          ]
+        },
+        {
+          "desc": "Volumen / mute / mic",
+          "keys": [
+            "XF86Vol",
+            "Mute"
+          ]
+        },
+        {
+          "desc": "Video wallpaper / luz nocturna",
+          "keys": [
+            "Mod+Alt+W",
+            "/",
+            "Mod+Alt+B"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Layouts / Columnas",
+      "tag": "tamaño y tiling",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Mover columna / ventana",
+          "keys": [
+            "Mod+Ctrl+HJKL"
+          ]
+        },
+        {
+          "desc": "Ancho de columna ±10%",
+          "keys": [
+            "Mod+-",
+            "/",
+            "Mod+="
+          ]
+        },
+        {
+          "desc": "Preset de ancho",
+          "keys": [
+            "Mod+R",
+            "/",
+            "Mod+Shift+R"
+          ]
+        },
+        {
+          "desc": "Consumir / expulsar",
+          "keys": [
+            "Mod+[",
+            "/",
+            "Mod+]"
+          ]
+        },
+        {
+          "desc": "Maximizar columna / fullscreen",
+          "keys": [
+            "Mod+Shift+A",
+            "/",
+            "Mod+Shift+M"
+          ]
+        },
+        {
+          "desc": "Centrar / pestañas",
+          "keys": [
+            "Mod+Shift+C",
+            "/",
+            "Mod+T"
+          ]
+        },
+        {
+          "desc": "Flotante",
+          "keys": [
+            "Mod+Shift+Ctrl+V"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Sistema / Sesión",
+      "tag": "Noctalia",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Overlay de atajos",
+          "keys": [
+            "Mod+Shift+/"
+          ],
+          "hot": [
+            "Mod+Shift+/"
+          ]
+        },
+        {
+          "desc": "Bloquear / sesión",
+          "keys": [
+            "Mod+L",
+            "/",
+            "Mod+Esc"
+          ]
+        },
+        {
+          "desc": "Control center / notificaciones",
+          "keys": [
+            "Mod+D",
+            "/",
+            "Mod+N"
+          ]
+        },
+        {
+          "desc": "Clipboard / wallpaper / emoji",
+          "keys": [
+            "Mod+V",
+            "Mod+,",
+            "Mod+."
+          ]
+        },
+        {
+          "desc": "Salir de niri",
+          "keys": [
+            "Ctrl+Alt+Del",
+            "/",
+            "Mod+Ctrl+Shift+Q"
+          ]
+        },
+        {
+          "desc": "Audio / Bluetooth / red",
+          "keys": [
+            "Mod+Shift+F2..F4"
+          ]
+        },
+        {
+          "desc": "README de niri",
+          "keys": [
+            "Mod+Shift+W"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Mod+H / Mod+Left",
+      "desc": "Foco a la columna izquierda",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Semicolon / Mod+Right",
+      "desc": "Foco a la columna derecha",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+J / Mod+Down",
+      "desc": "Foco a la ventana de abajo",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+K / Mod+Up",
+      "desc": "Foco a la ventana de arriba",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Alt+Left / Alt+Right",
+      "desc": "Foco columna izquierda / derecha",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Alt+Up / Alt+Down",
+      "desc": "Foco ventana arriba / abajo",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Home / Mod+End",
+      "desc": "Foco primera / última columna",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Q",
+      "desc": "Cerrar ventana",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Tab",
+      "desc": "Alternar overview",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Alt+Tab",
+      "desc": "Siguiente ventana del workspace",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Alt+Up / Mod+Alt+Down",
+      "desc": "Foco ventana o workspace arriba / abajo",
+      "group": "Ventanas/Foco"
+    },
+    {
+      "keys": "Mod+Ctrl+H / Mod+Ctrl+Left",
+      "desc": "Mover columna a la izquierda",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+L / Mod+Ctrl+Right",
+      "desc": "Mover columna a la derecha",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+J / Mod+Ctrl+Down",
+      "desc": "Mover ventana abajo",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+K / Mod+Ctrl+Up",
+      "desc": "Mover ventana arriba",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+Home / Mod+Ctrl+End",
+      "desc": "Mover columna al inicio / al final",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Minus / Mod+Equal",
+      "desc": "Ancho de columna -10% / +10%",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Shift+Minus / Mod+Shift+Equal",
+      "desc": "Alto de ventana -10% / +10%",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+R / Mod+Shift+R",
+      "desc": "Ancho preset siguiente / anterior",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+R",
+      "desc": "Resetear alto de ventana",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+Shift+R",
+      "desc": "Siguiente alto preset",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+[ / Mod+]",
+      "desc": "Consumir o expulsar ventana izquierda / derecha",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+Comma",
+      "desc": "Consumir ventana dentro de la columna",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+Period",
+      "desc": "Expulsar ventana de la columna",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Shift+A",
+      "desc": "Maximizar columna",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+M",
+      "desc": "Maximizar ventana a los bordes",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Shift+M",
+      "desc": "Pantalla completa",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+F",
+      "desc": "Expandir columna al ancho disponible",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Shift+C",
+      "desc": "Centrar columna",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+C",
+      "desc": "Centrar columnas visibles",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Alt+C",
+      "desc": "Alternar centrado",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+T",
+      "desc": "Alternar columna en pestañas",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Shift+Ctrl+V",
+      "desc": "Alternar ventana flotante",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+Ctrl+V",
+      "desc": "Cambiar foco entre flotantes y tiling",
+      "group": "Layouts/Columnas"
+    },
+    {
+      "keys": "Mod+1..9 / Mod+0",
+      "desc": "Ir al workspace 1–9 / 10",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Shift+1..9 / Mod+Shift+0",
+      "desc": "Mover solo la ventana al workspace 1–9 / 10",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Ctrl+1..9 / Mod+Ctrl+0",
+      "desc": "Mover la columna al workspace 1–9 / 10",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+U / Mod+I",
+      "desc": "Workspace abajo / arriba",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Ctrl+U / Mod+Ctrl+I",
+      "desc": "Mover columna al workspace de abajo / arriba",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Shift+U / Mod+Shift+I",
+      "desc": "Mover workspace abajo / arriba",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Grave",
+      "desc": "Workspace anterior",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Shift+Ctrl+Left/Right/Up/Down",
+      "desc": "Foco al monitor en esa dirección",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Alt+Ctrl+Left/Right/Up/Down",
+      "desc": "Mover columna al monitor en esa dirección",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Shift+Ctrl+H/L/K/J",
+      "desc": "Mover workspace al monitor izquierda / derecha / arriba / abajo",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Alt+X",
+      "desc": "Alternar perfil de monitores",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+Wheel",
+      "desc": "Rueda: cambiar workspace; con Ctrl mueve la columna; con Shift enfoca columnas",
+      "group": "Workspaces/Monitores"
+    },
+    {
+      "keys": "Mod+X",
+      "desc": "Terminal kitty",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Return",
+      "desc": "Terminal kitty aquí (kitty-here)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Apostrophe",
+      "desc": "Scratchpad kitty flotante",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+E",
+      "desc": "Emacs",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+F",
+      "desc": "Archivos (luciole)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+F",
+      "desc": "Qutebrowser",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+B",
+      "desc": "Zen Browser",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Alt+G",
+      "desc": "Grok Bot",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+O",
+      "desc": "KeePassXC",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+O",
+      "desc": "OCR",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Z",
+      "desc": "Strata",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Space",
+      "desc": "Fuzzel",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+A",
+      "desc": "Paleta de comandos (fz)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+S",
+      "desc": "Búsqueda web (fz-search)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+B",
+      "desc": "Portapapeles (fz-clip)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+V",
+      "desc": "Ventanas (fz-windows)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+N",
+      "desc": "Acciones de niri (fz-niri)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Shift+E",
+      "desc": "Command palette (quickshell)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Ctrl+M",
+      "desc": "rmpc flotante",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Alt+S",
+      "desc": "Búsqueda de archivos (Noctalia)",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+Alt+T",
+      "desc": "Añadir magnet a TorBox",
+      "group": "Apps/Launchers"
+    },
+    {
+      "keys": "Mod+P",
+      "desc": "Captura interactiva",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Shift+P",
+      "desc": "Captura de pantalla",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Ctrl+Alt+Print",
+      "desc": "Captura de ventana",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Ctrl+P",
+      "desc": "Captura de pantalla al portapapeles",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Print / Mod+Ctrl+S",
+      "desc": "Anotar región (slurp + grim + swappy)",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+G",
+      "desc": "Grabar pantalla",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Shift+Z",
+      "desc": "Selector de color",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "XF86AudioRaiseVolume / LowerVolume",
+      "desc": "Subir / bajar volumen",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "XF86AudioMute",
+      "desc": "Silenciar salida",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "XF86AudioMicMute",
+      "desc": "Silenciar micrófono",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "XF86AudioPlay / Next / Prev",
+      "desc": "Play-pausa / siguiente / anterior",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Alt+W",
+      "desc": "Alternar video wallpaper",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Alt+N",
+      "desc": "Siguiente video wallpaper",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Alt+A",
+      "desc": "Selector de animaciones",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Alt+B",
+      "desc": "Luz nocturna",
+      "group": "Capturas/Media"
+    },
+    {
+      "keys": "Mod+Shift+Slash",
+      "desc": "Overlay de keybindings (quickshell)",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+L",
+      "desc": "Bloquear pantalla",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Comma",
+      "desc": "Wallpaper",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Period",
+      "desc": "Emoji",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+V",
+      "desc": "Portapapeles Noctalia",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+D",
+      "desc": "Control Center",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+N",
+      "desc": "Notificaciones",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Escape",
+      "desc": "Sesión",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Alt+I",
+      "desc": "Ajustes Noctalia",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Alt+V",
+      "desc": "Voxtype",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+D",
+      "desc": "Paneles ASUS",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+G",
+      "desc": "Modo gaming (niri-shift)",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+F2",
+      "desc": "Audio (pavucontrol)",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+F3",
+      "desc": "Bluetooth",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+F4",
+      "desc": "Red",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Shift+W",
+      "desc": "README de niri en Emacs",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Ctrl+Escape",
+      "desc": "Alternar inhibición de atajos",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Ctrl+Alt+Delete / Mod+Ctrl+Shift+Q",
+      "desc": "Salir de niri",
+      "group": "Sistema/Sesión"
+    },
+    {
+      "keys": "Mod+Alt+P",
+      "desc": "TV: play/pausa",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+K",
+      "desc": "TV: subir volumen",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+J",
+      "desc": "TV: bajar volumen",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+M",
+      "desc": "TV: mute",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+H",
+      "desc": "TV: home OmarchyTV",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+Y",
+      "desc": "TV: YouTube",
+      "group": "OmarchyTV"
+    },
+    {
+      "keys": "Mod+Alt+F",
+      "desc": "TV: Spotify",
+      "group": "OmarchyTV"
+    }
+  ]
+}

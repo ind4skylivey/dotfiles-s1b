@@ -1,0 +1,461 @@
+{
+  "id": "qutebrowser",
+  "title": "QUTEBROWSER",
+  "subtitle": "Bindings de ~/.config/qutebrowser/config.py · reemplazan el mapa normal",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "f",
+      "j",
+      "k",
+      "x"
+    ]
+  },
+  "footer": {
+    "badge": "QUTEBROWSER",
+    "left": "Mod+Shift+F abre qutebrowser desde niri",
+    "right": "fuente: config.py sección KEYBINDINGS"
+  },
+  "cards": [
+    {
+      "title": "01 · Scroll",
+      "tag": "página",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Abajo / arriba",
+          "keys": [
+            "j",
+            "/",
+            "k"
+          ],
+          "hot": [
+            "j",
+            "k"
+          ]
+        },
+        {
+          "desc": "Izquierda / derecha",
+          "keys": [
+            "h",
+            "/",
+            "l"
+          ]
+        },
+        {
+          "desc": "Inicio / final",
+          "keys": [
+            "gg",
+            "/",
+            "G"
+          ]
+        },
+        {
+          "desc": "Media página",
+          "keys": [
+            "d",
+            "/",
+            "u"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Pestañas",
+      "tag": "tabs",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Nueva pestaña",
+          "keys": [
+            "t"
+          ],
+          "hot": [
+            "t"
+          ]
+        },
+        {
+          "desc": "Cerrar / deshacer",
+          "keys": [
+            "x",
+            "/",
+            "X"
+          ],
+          "hot": [
+            "x"
+          ]
+        },
+        {
+          "desc": "Anterior / siguiente",
+          "keys": [
+            "J",
+            "/",
+            "K"
+          ]
+        },
+        {
+          "desc": "Primera / última",
+          "keys": [
+            "g0",
+            "/",
+            "g$"
+          ]
+        },
+        {
+          "desc": "Atrás / adelante",
+          "keys": [
+            "H",
+            "/",
+            "L"
+          ]
+        },
+        {
+          "desc": "Recargar",
+          "keys": [
+            "r"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Hints",
+      "tag": "links",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Hint aquí / pestaña nueva",
+          "keys": [
+            "f",
+            "/",
+            "F"
+          ],
+          "hot": [
+            "f"
+          ]
+        },
+        {
+          "desc": "Hint abrir / pestaña",
+          "keys": [
+            ";o",
+            "/",
+            ";t"
+          ]
+        },
+        {
+          "desc": "Copiar URL de link",
+          "keys": [
+            ";y"
+          ]
+        },
+        {
+          "desc": "Descargar link",
+          "keys": [
+            ";d"
+          ]
+        },
+        {
+          "desc": "Link en mpv / zathura",
+          "keys": [
+            ";v",
+            "/",
+            ";p"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · URL y búsqueda",
+      "tag": "clipboard",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Abrir URL",
+          "keys": [
+            "o",
+            "/",
+            "O"
+          ]
+        },
+        {
+          "desc": "Copiar URL",
+          "keys": [
+            "yy"
+          ],
+          "hot": [
+            "yy"
+          ]
+        },
+        {
+          "desc": "Abrir portapapeles",
+          "keys": [
+            "pp",
+            "/",
+            "pP"
+          ]
+        },
+        {
+          "desc": "Buscar",
+          "keys": [
+            "/",
+            "/",
+            "?"
+          ],
+          "hot": [
+            "/"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior",
+          "keys": [
+            "n",
+            "/",
+            "N"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Zoom y toggles",
+      "tag": "contenido",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Zoom in / out / reset",
+          "keys": [
+            "+",
+            "-",
+            "="
+          ]
+        },
+        {
+          "desc": "JavaScript",
+          "keys": [
+            "ts"
+          ]
+        },
+        {
+          "desc": "Imágenes",
+          "keys": [
+            "ti"
+          ]
+        },
+        {
+          "desc": "Cookies / plugins / fuentes",
+          "keys": [
+            "td",
+            "tp",
+            "tf"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Externos",
+      "tag": "coma",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "mpv / yt-dlp",
+          "keys": [
+            ",m",
+            "/",
+            ",d"
+          ]
+        },
+        {
+          "desc": "streamlink / zathura",
+          "keys": [
+            ",s",
+            "/",
+            ",p"
+          ]
+        },
+        {
+          "desc": "Dashboard",
+          "keys": [
+            ",h"
+          ]
+        },
+        {
+          "desc": "Editor desde insert",
+          "keys": [
+            "Ctrl+O"
+          ]
+        },
+        {
+          "desc": "Salir de modo",
+          "keys": [
+            "Esc"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "j / k",
+      "desc": "Scroll abajo / arriba",
+      "group": "Scroll"
+    },
+    {
+      "keys": "h / l",
+      "desc": "Scroll izquierda / derecha",
+      "group": "Scroll"
+    },
+    {
+      "keys": "gg / G",
+      "desc": "Inicio / final",
+      "group": "Scroll"
+    },
+    {
+      "keys": "d / u",
+      "desc": "Media página abajo / arriba",
+      "group": "Scroll"
+    },
+    {
+      "keys": "t",
+      "desc": "Abrir pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "T",
+      "desc": "Abrir pestaña con la URL actual",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "x / X",
+      "desc": "Cerrar pestaña / deshacer cierre",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "J / K",
+      "desc": "Pestaña anterior / siguiente",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "gT / gt",
+      "desc": "Pestaña anterior / siguiente",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "g0 / g$",
+      "desc": "Primera / última pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "H / L",
+      "desc": "Atrás / adelante",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "r / R",
+      "desc": "Recargar / recargar forzado",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "f / F",
+      "desc": "Hint en esta pestaña / en pestaña nueva",
+      "group": "Hints y links"
+    },
+    {
+      "keys": ";o / ;t",
+      "desc": "Hint: abrir / abrir en pestaña",
+      "group": "Hints y links"
+    },
+    {
+      "keys": ";y",
+      "desc": "Hint: copiar URL",
+      "group": "Hints y links"
+    },
+    {
+      "keys": ";d",
+      "desc": "Hint: descargar",
+      "group": "Hints y links"
+    },
+    {
+      "keys": ";v",
+      "desc": "Hint: abrir en mpv",
+      "group": "Hints y links"
+    },
+    {
+      "keys": ";p",
+      "desc": "Hint: abrir en zathura",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "yy",
+      "desc": "Copiar URL",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "pp / pP",
+      "desc": "Abrir portapapeles / en pestaña",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "o / O",
+      "desc": "Abrir URL",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "/ / ?",
+      "desc": "Buscar adelante / atrás",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Siguiente / anterior resultado",
+      "group": "Hints y links"
+    },
+    {
+      "keys": "+ / - / =",
+      "desc": "Zoom in / out / reset",
+      "group": "Extras"
+    },
+    {
+      "keys": "ts",
+      "desc": "Alternar JavaScript",
+      "group": "Extras"
+    },
+    {
+      "keys": "ti",
+      "desc": "Alternar imágenes",
+      "group": "Extras"
+    },
+    {
+      "keys": ",m",
+      "desc": "Abrir URL en mpv",
+      "group": "Extras"
+    },
+    {
+      "keys": ",d",
+      "desc": "Descargar con yt-dlp",
+      "group": "Extras"
+    },
+    {
+      "keys": ",s",
+      "desc": "streamlink",
+      "group": "Extras"
+    },
+    {
+      "keys": ",p",
+      "desc": "Abrir en zathura",
+      "group": "Extras"
+    },
+    {
+      "keys": ",h",
+      "desc": "Dashboard localhost:9999",
+      "group": "Extras"
+    },
+    {
+      "keys": "Ctrl+O",
+      "desc": "Modo insert: abrir editor",
+      "group": "Extras"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Salir del modo",
+      "group": "Extras"
+    }
+  ]
+}

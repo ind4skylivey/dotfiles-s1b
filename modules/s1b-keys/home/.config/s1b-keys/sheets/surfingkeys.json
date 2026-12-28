@@ -1,0 +1,559 @@
+{
+  "id": "surfingkeys",
+  "title": "SURFINGKEYS",
+  "subtitle": "Navegación solo teclado en Ardia · S1B Neon · Mayúsculas = Shift",
+  "reuse_png": "/workspace/surfingkeys-cheatsheet-s1b.png",
+  "starter": {
+    "label": "Empieza con estas 6:",
+    "keys": [
+      "f",
+      "d",
+      "e",
+      "S",
+      "D",
+      "E",
+      "R",
+      "x",
+      "?"
+    ]
+  },
+  "footer": {
+    "badge": "STARTPAGE 127.0.0.1:7777",
+    "left": "letra abrir aquí · Shift+letra pestaña nueva · / DuckDuckGo · Esc NORMAL · ? ayuda",
+    "right": "Alt+s desactiva Surfingkeys en 127.0.0.1 / Gmail / Linear"
+  },
+  "cards": [
+    {
+      "title": "01 · Scroll",
+      "tag": "moverte en la página",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Bajar / subir suave",
+          "keys": [
+            "j",
+            "/",
+            "k"
+          ]
+        },
+        {
+          "desc": "Media pantalla abajo / arriba",
+          "keys": [
+            "d",
+            "/",
+            "e"
+          ],
+          "hot": [
+            "d",
+            "e"
+          ]
+        },
+        {
+          "desc": "Ir al inicio / al final",
+          "keys": [
+            "gg",
+            "/",
+            "G"
+          ]
+        },
+        {
+          "desc": "Scroll izquierda / derecha",
+          "keys": [
+            "h",
+            "/",
+            "l"
+          ]
+        },
+        {
+          "desc": "Borde izquierdo / derecho",
+          "keys": [
+            "0",
+            "/",
+            "$"
+          ]
+        },
+        {
+          "desc": "Cambiar panel de scroll",
+          "keys": [
+            "cs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Links y Clics",
+      "tag": "cero mouse",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Abrir link con etiquetas",
+          "keys": [
+            "f"
+          ],
+          "hot": [
+            "f"
+          ]
+        },
+        {
+          "desc": "Abrir link en pestaña nueva",
+          "keys": [
+            "C"
+          ],
+          "hot": [
+            "C"
+          ]
+        },
+        {
+          "desc": "Abrir varios links seguidos",
+          "keys": [
+            "cf"
+          ]
+        },
+        {
+          "desc": "Saltar a caja de texto / input",
+          "keys": [
+            "i"
+          ],
+          "hot": [
+            "i"
+          ]
+        },
+        {
+          "desc": "Copiar URL actual",
+          "keys": [
+            "yy"
+          ]
+        },
+        {
+          "desc": "Copiar URL de un link",
+          "keys": [
+            "ya"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Pestañas",
+      "tag": "tabs",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Pestaña izquierda / derecha",
+          "keys": [
+            "E",
+            "/",
+            "R"
+          ],
+          "hot": [
+            "E",
+            "R"
+          ]
+        },
+        {
+          "desc": "Cerrar / reabrir cerrada",
+          "keys": [
+            "x",
+            "/",
+            "X"
+          ],
+          "hot": [
+            "x",
+            "X"
+          ]
+        },
+        {
+          "desc": "Recargar página",
+          "keys": [
+            "r"
+          ]
+        },
+        {
+          "desc": "Nueva pestaña / duplicar",
+          "keys": [
+            "on",
+            "/",
+            "yt"
+          ]
+        },
+        {
+          "desc": "Primera / última pestaña",
+          "keys": [
+            "g0",
+            "/",
+            "g$"
+          ]
+        },
+        {
+          "desc": "Mover tab a otra ventana",
+          "keys": [
+            "W"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Historial y Buscar",
+      "tag": "navegación",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Atrás / adelante en historial",
+          "keys": [
+            "S",
+            "/",
+            "D"
+          ],
+          "hot": [
+            "S",
+            "D"
+          ]
+        },
+        {
+          "desc": "Buscar texto en página",
+          "keys": [
+            "/"
+          ],
+          "hot": [
+            "/"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior match",
+          "keys": [
+            "n",
+            "/",
+            "N"
+          ]
+        },
+        {
+          "desc": "Abrir URL / Omnibar",
+          "keys": [
+            "t"
+          ]
+        },
+        {
+          "desc": "Abrir un bookmark",
+          "keys": [
+            "b"
+          ]
+        },
+        {
+          "desc": "Subir a la raíz del dominio",
+          "keys": [
+            "gU"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Copiar y Visual",
+      "tag": "modo Vim",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Activar modo Visual (seleccionar)",
+          "keys": [
+            "v"
+          ]
+        },
+        {
+          "desc": "Copiar texto de un elemento",
+          "keys": [
+            "yv"
+          ]
+        },
+        {
+          "desc": "Abrir link del portapapeles",
+          "keys": [
+            "cc"
+          ]
+        },
+        {
+          "desc": "Buscar selección en Google",
+          "keys": [
+            "sg"
+          ]
+        },
+        {
+          "desc": "Cambiar de iframe",
+          "keys": [
+            "w"
+          ]
+        },
+        {
+          "desc": "Editar settings Surfingkeys",
+          "keys": [
+            ";e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Salvavidas + Ardia",
+      "tag": "imprescindibles",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Ver ayuda rápida en cualquier web",
+          "keys": [
+            "?"
+          ],
+          "hot": [
+            "?"
+          ]
+        },
+        {
+          "desc": "Pausar Surfingkeys en este sitio",
+          "keys": [
+            "Alt",
+            "+",
+            "s"
+          ],
+          "hot": [
+            "Alt",
+            "s"
+          ]
+        },
+        {
+          "desc": "Salir de input / modo visual",
+          "keys": [
+            "Esc"
+          ]
+        },
+        {
+          "desc": "Cambiar Space / Workspace",
+          "keys": [
+            "Ctrl",
+            "+",
+            "1..6"
+          ]
+        },
+        {
+          "desc": "Abrir link en Peek (Glance)",
+          "keys": [
+            "Alt",
+            "+",
+            "Click"
+          ]
+        },
+        {
+          "desc": "Abrir link en Split View",
+          "keys": [
+            "Alt",
+            "+",
+            "Shift",
+            "+",
+            "Click"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "j / k",
+      "desc": "Bajar / subir suave",
+      "group": "Scroll"
+    },
+    {
+      "keys": "d / e",
+      "desc": "Media pantalla abajo / arriba",
+      "group": "Scroll"
+    },
+    {
+      "keys": "gg / G",
+      "desc": "Ir al inicio / al final",
+      "group": "Scroll"
+    },
+    {
+      "keys": "h / l",
+      "desc": "Scroll izquierda / derecha",
+      "group": "Scroll"
+    },
+    {
+      "keys": "0 / $",
+      "desc": "Borde izquierdo / derecho",
+      "group": "Scroll"
+    },
+    {
+      "keys": "cs",
+      "desc": "Cambiar panel de scroll",
+      "group": "Scroll"
+    },
+    {
+      "keys": "f",
+      "desc": "Abrir link con etiquetas",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "C",
+      "desc": "Abrir link en pestaña nueva",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "cf",
+      "desc": "Abrir varios links seguidos",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "i",
+      "desc": "Saltar a caja de texto / input",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "yy",
+      "desc": "Copiar URL actual",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "ya",
+      "desc": "Copiar URL de un link",
+      "group": "Links y clics"
+    },
+    {
+      "keys": "E / R",
+      "desc": "Pestaña izquierda / derecha",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "x / X",
+      "desc": "Cerrar / reabrir cerrada",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "r",
+      "desc": "Recargar página",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "on / yt",
+      "desc": "Nueva pestaña / duplicar",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "g0 / g$",
+      "desc": "Primera / última pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "W",
+      "desc": "Mover tab a otra ventana",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "S / D",
+      "desc": "Atrás / adelante en historial",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "/",
+      "desc": "Buscar texto en página",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "n / N",
+      "desc": "Siguiente / anterior match",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "t",
+      "desc": "Abrir URL / Omnibar",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "b",
+      "desc": "Abrir un bookmark",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "gU",
+      "desc": "Subir a la raíz del dominio",
+      "group": "Historial y buscar"
+    },
+    {
+      "keys": "v",
+      "desc": "Activar modo Visual (seleccionar)",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": "yv",
+      "desc": "Copiar texto de un elemento",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": "cc",
+      "desc": "Abrir link del portapapeles",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": "sg",
+      "desc": "Buscar selección en Google",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": "w",
+      "desc": "Cambiar de iframe",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": ";e",
+      "desc": "Editar settings Surfingkeys",
+      "group": "Copiar y visual"
+    },
+    {
+      "keys": "?",
+      "desc": "Ver ayuda rápida en cualquier web",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "Alt+s",
+      "desc": "Pausar Surfingkeys en este sitio",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Salir de input / modo visual",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "Ctrl+1..6",
+      "desc": "Cambiar Space / Workspace",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "Alt+Click",
+      "desc": "Abrir link en Peek (Glance)",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "Alt+Shift+Click",
+      "desc": "Abrir link en Split View",
+      "group": "Salvavidas + Ardia"
+    },
+    {
+      "keys": "letra",
+      "desc": "Startpage: abrir aquí",
+      "group": "Startpage"
+    },
+    {
+      "keys": "Shift+letra",
+      "desc": "Startpage: pestaña nueva",
+      "group": "Startpage"
+    },
+    {
+      "keys": "/",
+      "desc": "Startpage: DuckDuckGo",
+      "group": "Startpage"
+    },
+    {
+      "keys": "Esc",
+      "desc": "Startpage: modo NORMAL",
+      "group": "Startpage"
+    },
+    {
+      "keys": "?",
+      "desc": "Startpage: ayuda",
+      "group": "Startpage"
+    }
+  ]
+}

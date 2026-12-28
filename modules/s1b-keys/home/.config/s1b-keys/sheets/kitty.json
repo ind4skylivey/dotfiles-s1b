@@ -1,0 +1,605 @@
+{
+  "id": "kitty",
+  "title": "KITTY",
+  "subtitle": "Maps personalizados de ~/.config/kitty/kitty.conf",
+  "starter": {
+    "label": "Empieza con:",
+    "keys": [
+      "Ctrl+Shift+T",
+      "Alt+1",
+      "Ctrl+Shift+U"
+    ]
+  },
+  "footer": {
+    "badge": "KITTY",
+    "left": "Hay maps propios de pestañas, splits, hints y overlays",
+    "right": "fuente: ~/.config/kitty/kitty.conf"
+  },
+  "cards": [
+    {
+      "title": "01 · Scroll",
+      "tag": "scrollback",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Línea arriba / abajo",
+          "keys": [
+            "Ctrl+Shift+K",
+            "/",
+            "Ctrl+Shift+J"
+          ]
+        },
+        {
+          "desc": "Página",
+          "keys": [
+            "Ctrl+Shift+[",
+            "/",
+            "Ctrl+Shift+]"
+          ]
+        },
+        {
+          "desc": "Página con flechas",
+          "keys": [
+            "Ctrl+Shift+Up",
+            "/",
+            "Ctrl+Shift+Down"
+          ]
+        },
+        {
+          "desc": "Inicio / final",
+          "keys": [
+            "Ctrl+Shift+Home",
+            "/",
+            "Ctrl+Shift+End"
+          ]
+        },
+        {
+          "desc": "Ver scrollback",
+          "keys": [
+            "Ctrl+Shift+G"
+          ],
+          "hot": [
+            "Ctrl+Shift+G"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Pestañas",
+      "tag": "tabs",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Nueva pestaña",
+          "keys": [
+            "Ctrl+Shift+T"
+          ],
+          "hot": [
+            "Ctrl+Shift+T"
+          ]
+        },
+        {
+          "desc": "Cerrar pestaña",
+          "keys": [
+            "Ctrl+Shift+W"
+          ]
+        },
+        {
+          "desc": "Siguiente / anterior",
+          "keys": [
+            "Ctrl+Shift+L",
+            "/",
+            "Ctrl+Shift+H"
+          ]
+        },
+        {
+          "desc": "Renombrar",
+          "keys": [
+            "Ctrl+Shift+R"
+          ]
+        },
+        {
+          "desc": "Ir a pestaña",
+          "keys": [
+            "Alt+1..9"
+          ],
+          "hot": [
+            "Alt+1..9"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Ventanas y layouts",
+      "tag": "splits",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Ventana vecina",
+          "keys": [
+            "Ctrl+flechas"
+          ]
+        },
+        {
+          "desc": "Split horizontal / vertical",
+          "keys": [
+            "Ctrl+Alt+H",
+            "/",
+            "Ctrl+Alt+V"
+          ]
+        },
+        {
+          "desc": "Layout stack",
+          "keys": [
+            "Ctrl+Shift+Z"
+          ]
+        },
+        {
+          "desc": "Layout horizontal",
+          "keys": [
+            "Ctrl+Shift+Space"
+          ]
+        },
+        {
+          "desc": "Layout vertical",
+          "keys": [
+            "Ctrl+Shift+O"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Buffers y fuente",
+      "tag": "copiar",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Buffer a copiar / pegar",
+          "keys": [
+            "F1",
+            "/",
+            "F2"
+          ]
+        },
+        {
+          "desc": "Buffer b / c",
+          "keys": [
+            "F3",
+            "F4",
+            "F5",
+            "F6"
+          ]
+        },
+        {
+          "desc": "Fuente + / - / reset",
+          "keys": [
+            "Ctrl++",
+            "Ctrl+-",
+            "Ctrl+0"
+          ]
+        },
+        {
+          "desc": "Pantalla completa",
+          "keys": [
+            "Ctrl+Shift+F11"
+          ]
+        },
+        {
+          "desc": "Kitty shell",
+          "keys": [
+            "Ctrl+Shift+Esc"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Hints",
+      "tag": "abrir desde pantalla",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "URL / IP / ruta",
+          "keys": [
+            "Ctrl+Shift+U",
+            "Ctrl+Shift+I",
+            "Ctrl+Shift+P"
+          ],
+          "hot": [
+            "Ctrl+Shift+U"
+          ]
+        },
+        {
+          "desc": "Git hash / email / UUID",
+          "keys": [
+            "Ctrl+Shift+G",
+            "Ctrl+Shift+E",
+            "Ctrl+Shift+X"
+          ]
+        },
+        {
+          "desc": "Línea / palabra / hash",
+          "keys": [
+            "Ctrl+Shift+L",
+            "Ctrl+Shift+W",
+            "Ctrl+Shift+H"
+          ]
+        },
+        {
+          "desc": "MAC / docker id",
+          "keys": [
+            "Ctrl+Shift+M",
+            "Ctrl+Shift+D"
+          ]
+        },
+        {
+          "desc": "Markers",
+          "keys": [
+            "Ctrl+Shift+1",
+            "Ctrl+Shift+2",
+            "Ctrl+Shift+3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Overlays",
+      "tag": "herramientas",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "ssh / git log / docker",
+          "keys": [
+            "Ctrl+Alt+S",
+            "Ctrl+Alt+G",
+            "Ctrl+Alt+D"
+          ]
+        },
+        {
+          "desc": "nvim / fish / kitty.conf",
+          "keys": [
+            "Ctrl+Alt+N",
+            "Ctrl+Alt+E",
+            "Ctrl+Alt+K"
+          ]
+        },
+        {
+          "desc": "btop / procesos / inxi",
+          "keys": [
+            "Ctrl+Alt+M",
+            "Ctrl+Alt+P",
+            "Ctrl+Alt+I"
+          ]
+        },
+        {
+          "desc": "kitten icat",
+          "keys": [
+            "Ctrl+Alt+1"
+          ],
+          "hot": [
+            "Ctrl+Alt+1"
+          ]
+        },
+        {
+          "desc": "kitten diff / themes",
+          "keys": [
+            "Ctrl+Alt+2",
+            "/",
+            "Ctrl+Alt+3"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Ctrl+Shift+K / Ctrl+Shift+J",
+      "desc": "Scroll una línea arriba / abajo",
+      "group": "Scroll"
+    },
+    {
+      "keys": "Ctrl+Shift+[ / Ctrl+Shift+]",
+      "desc": "Página arriba / abajo",
+      "group": "Scroll"
+    },
+    {
+      "keys": "Ctrl+Shift+Up / Ctrl+Shift+Down",
+      "desc": "Página arriba / abajo",
+      "group": "Scroll"
+    },
+    {
+      "keys": "Ctrl+Shift+Home / Ctrl+Shift+End",
+      "desc": "Inicio / final del scrollback",
+      "group": "Scroll"
+    },
+    {
+      "keys": "Ctrl+Shift+G",
+      "desc": "Ver scrollback",
+      "group": "Scroll"
+    },
+    {
+      "keys": "Ctrl+Shift+T",
+      "desc": "Nueva pestaña con el directorio actual",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "Ctrl+Shift+W",
+      "desc": "Cerrar pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "Ctrl+Shift+L / Ctrl+Shift+H",
+      "desc": "Pestaña siguiente / anterior",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "Ctrl+Shift+R",
+      "desc": "Renombrar pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "Alt+1..9",
+      "desc": "Ir a la pestaña",
+      "group": "Pestañas"
+    },
+    {
+      "keys": "Ctrl+Left/Right/Up/Down",
+      "desc": "Ventana vecina",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Ctrl+Alt+H",
+      "desc": "Split horizontal",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Ctrl+Alt+V",
+      "desc": "Split vertical",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Ctrl+Shift+Z",
+      "desc": "Layout stack",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Ctrl+Shift+Space",
+      "desc": "Layout horizontal",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "Ctrl+Shift+O",
+      "desc": "Layout vertical",
+      "group": "Ventanas"
+    },
+    {
+      "keys": "F1 / F2",
+      "desc": "Copiar / pegar buffer a",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "F3 / F4",
+      "desc": "Copiar / pegar buffer b",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "F5 / F6",
+      "desc": "Copiar / pegar buffer c",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl++ / Ctrl+-",
+      "desc": "Aumentar / reducir fuente",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl+0",
+      "desc": "Resetear fuente",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl+Shift+F11",
+      "desc": "Pantalla completa",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl+Shift+D",
+      "desc": "Debug de config",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl+Shift+Escape",
+      "desc": "Shell de kitty",
+      "group": "Buffers y fuente"
+    },
+    {
+      "keys": "Ctrl+Shift+U",
+      "desc": "Hints de URL",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+I",
+      "desc": "Hints de IP",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+P",
+      "desc": "Hints de ruta hacia nvim",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+G",
+      "desc": "Hints de hash git",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+E",
+      "desc": "Hints de email",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+X",
+      "desc": "Hints de UUID",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+M",
+      "desc": "Hints de MAC",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+D",
+      "desc": "Hints de id docker",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+L",
+      "desc": "Hints de línea",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+W",
+      "desc": "Hints de palabra",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+H",
+      "desc": "Hints de hash",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Shift+1 / 2 / 3",
+      "desc": "Crear / quitar / alternar marker",
+      "group": "Hints"
+    },
+    {
+      "keys": "Ctrl+Alt+S",
+      "desc": "Overlay ssh con fzf",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+G",
+      "desc": "Overlay git log",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+D",
+      "desc": "Overlay docker ps",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+N",
+      "desc": "Overlay nvim",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+E",
+      "desc": "Editar config de fish",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+K",
+      "desc": "Editar kitty.conf",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+M",
+      "desc": "Overlay btop",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+P",
+      "desc": "Overlay procesos con fzf",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+I",
+      "desc": "Overlay inxi",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+C",
+      "desc": "Overlay perfil GitHub",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+W",
+      "desc": "Overlay nmtui",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+T",
+      "desc": "Overlay nethogs",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+B",
+      "desc": "Overlay ramas git",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+F",
+      "desc": "Overlay git log gráfico",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+X",
+      "desc": "Overlay git status",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+D",
+      "desc": "Overlay docker stats",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+C",
+      "desc": "Overlay podman ps",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+L",
+      "desc": "Overlay docker logs",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+F",
+      "desc": "Overlay lf",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+N",
+      "desc": "Overlay nnn",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+Shift+T",
+      "desc": "Overlay tree",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Shift+F",
+      "desc": "Overlay tipos de rg",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Shift+A",
+      "desc": "Overlay rg",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+1",
+      "desc": "kitten icat",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+2",
+      "desc": "kitten diff",
+      "group": "Overlays"
+    },
+    {
+      "keys": "Ctrl+Alt+3",
+      "desc": "kitten themes",
+      "group": "Overlays"
+    }
+  ]
+}

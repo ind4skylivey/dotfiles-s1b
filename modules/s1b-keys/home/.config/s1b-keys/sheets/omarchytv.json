@@ -1,0 +1,278 @@
+{
+  "id": "omarchytv",
+  "title": "OMARCHYTV",
+  "subtitle": "Control de la TV · binds de niri + atajos del panel omarchy-link",
+  "starter": {
+    "label": "Desde niri:",
+    "keys": [
+      "Mod+Alt+P",
+      "Mod+Alt+H"
+    ]
+  },
+  "footer": {
+    "badge": "OMARCHYTV",
+    "left": "Mod+Alt+T no lanza el menú de la TV: en niri abre TorBox",
+    "right": "tvkeys en fish lista estos atajos"
+  },
+  "cards": [
+    {
+      "title": "01 · Reproducción",
+      "tag": "Mod+Alt",
+      "accent": "cyan",
+      "rows": [
+        {
+          "desc": "Play / pausa",
+          "keys": [
+            "Mod+Alt+P"
+          ],
+          "hot": [
+            "Mod+Alt+P"
+          ]
+        },
+        {
+          "desc": "Subir volumen",
+          "keys": [
+            "Mod+Alt+K"
+          ],
+          "hot": [
+            "Mod+Alt+K"
+          ]
+        },
+        {
+          "desc": "Bajar volumen",
+          "keys": [
+            "Mod+Alt+J"
+          ],
+          "hot": [
+            "Mod+Alt+J"
+          ]
+        },
+        {
+          "desc": "Mute",
+          "keys": [
+            "Mod+Alt+M"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02 · Apps de la TV",
+      "tag": "launch",
+      "accent": "pink",
+      "rows": [
+        {
+          "desc": "Home OmarchyTV",
+          "keys": [
+            "Mod+Alt+H"
+          ],
+          "hot": [
+            "Mod+Alt+H"
+          ]
+        },
+        {
+          "desc": "YouTube",
+          "keys": [
+            "Mod+Alt+Y"
+          ]
+        },
+        {
+          "desc": "Spotify",
+          "keys": [
+            "Mod+Alt+F"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03 · Panel omarchy-link",
+      "tag": "con el panel abierto",
+      "accent": "violet",
+      "rows": [
+        {
+          "desc": "Home / back",
+          "keys": [
+            "H",
+            "/",
+            "B"
+          ]
+        },
+        {
+          "desc": "Play / pausa",
+          "keys": [
+            "P"
+          ],
+          "hot": [
+            "P"
+          ]
+        },
+        {
+          "desc": "Volumen",
+          "keys": [
+            "+",
+            "/",
+            "-"
+          ]
+        },
+        {
+          "desc": "Mute",
+          "keys": [
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04 · Panel, resto",
+      "tag": "widget",
+      "accent": "green",
+      "rows": [
+        {
+          "desc": "Apps",
+          "keys": [
+            "A"
+          ]
+        },
+        {
+          "desc": "Sincronizar tema",
+          "keys": [
+            "T"
+          ]
+        },
+        {
+          "desc": "Rescan",
+          "keys": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Recordatorio",
+      "tag": "fish",
+      "accent": "amber",
+      "rows": [
+        {
+          "desc": "Listar atajos de la TV",
+          "keys": [
+            "tvkeys"
+          ],
+          "hot": [
+            "tvkeys"
+          ]
+        },
+        {
+          "desc": "Mando por CLI",
+          "keys": [
+            "omarchy-link key"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · No instalado",
+      "tag": "ojo",
+      "accent": "ice",
+      "rows": [
+        {
+          "desc": "Sugerido en DESIGN.md, no está bound",
+          "keys": [
+            "Mod+Alt+T"
+          ]
+        },
+        {
+          "desc": "Mod+Alt+T hoy es TorBox",
+          "keys": [
+            "Mod+Alt+T"
+          ]
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "keys": "Mod+Alt+P",
+      "desc": "Play / pausa",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+K",
+      "desc": "Subir volumen",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+J",
+      "desc": "Bajar volumen",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+M",
+      "desc": "Mute",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+H",
+      "desc": "Abrir home de OmarchyTV",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+Y",
+      "desc": "Abrir YouTube en la TV",
+      "group": "Niri global"
+    },
+    {
+      "keys": "Mod+Alt+F",
+      "desc": "Abrir Spotify en la TV",
+      "group": "Niri global"
+    },
+    {
+      "keys": "H",
+      "desc": "Home",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "B",
+      "desc": "Back",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "P",
+      "desc": "Play / pausa",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "+ / -",
+      "desc": "Volumen",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "M",
+      "desc": "Mute",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "A",
+      "desc": "Apps",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "T",
+      "desc": "Sincronizar tema",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "R",
+      "desc": "Rescan",
+      "group": "Panel omarchy-link"
+    },
+    {
+      "keys": "tvkeys",
+      "desc": "Función fish que lista los atajos Mod+Alt de la TV",
+      "group": "Comandos"
+    },
+    {
+      "keys": "omarchy-link key",
+      "desc": "Enviar tecla de mando: home, back, play_pause, volume_up, volume_down, mute",
+      "group": "Comandos"
+    }
+  ]
+}
